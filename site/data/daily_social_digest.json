@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-11-26T11:30:59Z",
+  "canonical_url": "https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/",
+  "metrics_snapshot": {
+    "tracked_saas_count": 100,
+    "verified_shift_events": 32,
+    "products_with_seat_minimums": 12,
+    "cumulative_10_seat_annual_delta_usd": 36581
+  },
+  "show_hn_post": {
+    "title": "Show HN: Open-source SaaS Shrinkflation & Seat-Minimum Tracker (100 B2B tools + Wayback diffs)",
+    "url": "https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/",
+    "comment_body": "We built a zero-fluff tracker and 12-month renewal TCO calculator covering 100 B2B SaaS tools and 32 documented pricing/packaging shifts (list hikes, 3-to-5 seat minimum traps, retired free plans, and metered AI resolution/credit pools).\n\nTwo anti-false-positive design choices in the Python stdlib pipeline:\n1) Strips geo-IP currency switchers (EUR/GBP/JPY) and cookie/DOM timestamps so localized rendering does not trigger bogus alerts.\n2) Models rigid seat-step buckets (e.g., paying for 10 seats when you have 6 teammates) alongside flat-workspace alternatives.\n\nPublic JSON API (`https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/api/v1/changes.json`) and Atom feed (`https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/feed.xml`) are open with zero auth."
+  },
+  "bluesky_posts": [
+    {
+      "topic": "Cursor Teams",
+      "text": "SaaS Renewal Audit: Cursor transitioned Pro/Teams plans from fixed 500 fast-request counts to API-rate compute credit pools.\n10-seat team impact: +$960/yr.\nCompare lean alternatives + Wayback proof: https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/?product=cursor-business"
+    },
+    {
+      "topic": "GitHub Team",
+      "text": "Packaging Shift [AI_CREDIT_CAP]: GitHub Copilot introduced monthly 'Premium Request' caps with $0.04/request overage metering.\nBefore vs After diff + TCO calculator across 100 tools: https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/?product=github-team"
+    }
+  ],
+  "youtube_shorts_15s_scripts": [
+    {
+      "duration_seconds": 15,
+      "hook_0_3s": "Why your 6-person SaaS renewal bills you for 10 full seats.",
+      "evidence_3_11s": "Across 100 B2B SaaS pricing pages we audited, 12 enforce multi-seat minimums or rigid 5-seat buckets, while AI add-ons tack on $8 to $50 per seat.",
+      "cta_11_15s": "Plug your seat count into the free SaaS Shrinkflation Watch calculator to check flat-rate switches."
+    }
+  ]
+}

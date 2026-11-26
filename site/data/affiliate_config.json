@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "disclosure_statement": "Transparency Disclosure: All alternative links currently point directly to official vendor pricing pages. Where PartnerStack or Impact referral partnerships are active, links carry rel='nofollow sponsored noopener' at zero added cost to buyers, and never alter TCO math or historical diff rankings.",
+  "default_rel": "nofollow sponsored noopener",
+  "alert_desk_email": "chaochenxuanhua@gmail.com",
+  "sponsor_inquiry_mailto": "mailto:chaochenxuanhua@gmail.com?subject=SaaS%20Price%20Watch%20-%20Newsletter%20Sponsor%20%2F%20Alert%20Desk%20Inquiry&body=Organization%3A%20%0ATarget%20Category%20or%20Stack%3A%20%0ATeam%20Seats%3A%20",
+  "partners": {
+    "attio": {
+      "name": "Attio",
+      "network": "PartnerStack",
+      "commission_tier": "20% recurring (12 months)",
+      "official_url": "https://attio.com/pricing",
+      "affiliate_url": "https://attio.com/pricing",
+      "switch_pitch": "No seat minimums, free up to 3 seats, flexible CRM objects ($29/seat Plus)."
+    },
+    "pipedrive": {
+      "name": "Pipedrive",
+      "network": "PartnerStack",
+      "commission_tier": "20% recurring (12 months)",
+      "official_url": "https://www.pipedrive.com/en/pricing",
+      "affiliate_url": "https://www.pipedrive.com/en/pricing",
+      "switch_pitch": "Fast deal pipeline without $1,500-$3,000 mandatory onboarding fees."
+    },
+    "zoho-crm": {
+      "name": "Zoho CRM",
+      "network": "Impact / Zoho Affiliate",
+      "commission_tier": "15% recurring (12 months)",
+      "official_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "affiliate_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "switch_pitch": "Single-seat scaling from $14-$23/user/mo annual; 3-user Free edition."
+    },
+    "folk-crm": {
+      "name": "folk",
+      "network": "PartnerStack",
+      "commission_tier": "25% recurring (12 months)",
+      "official_url": "https://www.folk.app/pricing",
+      "affiliate_url": "https://www.folk.app/pricing",
+      "switch_pitch": "Clean Notion-like relationship CRM at $20/user/mo annual."
+    },
+    "close-crm": {
+      "name": "Close",
+      "network": "PartnerStack",
+      "commission_tier": "20% recurring (12 months)",
+      "official_url": "https://www.close.com/pricing",
+      "affiliate_url": "https://www.close.com/pricing",
+      "switch_pitch": "Built-in calling, SMS, and sequences without multi-hub add-on sprawl."
+    },
+    "cal-com": {
+      "name": "Cal.com",
+      "network": "Cal Partner Program",
+      "commission_tier": "20% recurring",
+      "official_url": "https://cal.com/pricing",
+      "affiliate_url": "https://cal.com/pricing",
+      "switch_pitch": "Unlimited event types for individuals ($0) and open-source routing."
+    },
+    "savvycal": {
+      "name": "SavvyCal",
+      "network": "Rewardful / Direct",
+      "commission_tier": "20% recurring",
+      "official_url": "https://savvycal.com/pricing",
+      "affiliate_url": "https://savvycal.com/pricing",
+      "switch_pitch": "Recipient calendar overlay at $12/user/mo without annual lock-in."
+    },
+    "brevo": {
+      "name": "Brevo",
+      "network": "PartnerStack",
+      "commission_tier": "EUR 100 / recurring tier",
+      "official_url": "https://www.brevo.com/pricing/",
+      "affiliate_url": "https://www.brevo.com/pricing/",
+      "switch_pitch": "Bills on email send volume ($9-$18/mo) instead of taxing stored contacts."
+    },
+    "mailerlite": {
+      "name": "MailerLite",
+      "network": "PartnerStack",
+      "commission_tier": "30% recurring",
+      "official_url": "https://www.mailerlite.com/pricing",
+      "affiliate_url": "https://www.mailerlite.com/pricing",
+      "switch_pitch": "Clean newsletter & automation stack ~50% leaner than Mailchimp."
+    },
+    "beehiiv": {
+      "name": "beehiiv",
+      "network": "PartnerStack",
+      "commission_tier": "50% (12 months)",
+      "official_url": "https://www.beehiiv.com/pricing",
+      "affiliate_url": "https://www.beehiiv.com/pricing",
+      "switch_pitch": "Flat subscriber tiers up to 100k with 0% cut on paid newsletters."
+    },
+    "kit-convertkit": {
+      "name": "Kit (ConvertKit)",
+      "network": "LinkMink / PartnerStack",
+      "commission_tier": "30% recurring (24 months)",
+      "official_url": "https://kit.com/pricing",
+      "affiliate_url": "https://kit.com/pricing",
+      "switch_pitch": "10,000-subscriber free Newsletter tier for lean media/creator ops."
+    },
+    "loops-so": {
+      "name": "Loops",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://loops.so/pricing",
+      "affiliate_url": "https://loops.so/pricing",
+      "switch_pitch": "SaaS product + marketing + transactional email in one $49/mo tier (unlimited seats)."
+    },
+    "resend": {
+      "name": "Resend",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://resend.com/pricing",
+      "affiliate_url": "https://resend.com/pricing",
+      "switch_pitch": "3,000 emails/mo permanent free tier; $20/mo flat for 50,000 sends."
+    },
+    "postmark": {
+      "name": "Postmark",
+      "network": "ActiveCampaign Partner",
+      "commission_tier": "20% recurring",
+      "official_url": "https://postmarkapp.com/pricing",
+      "affiliate_url": "https://postmarkapp.com/pricing",
+      "switch_pitch": "Fast transactional SMTP/API starting at $15/mo for 10,000 emails."
+    },
+    "buffer": {
+      "name": "Buffer",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://buffer.com/pricing",
+      "affiliate_url": "https://buffer.com/pricing",
+      "switch_pitch": "$5-$10 per social channel with unlimited users vs Hootsuite $99-$249/mo."
+    },
+    "framer": {
+      "name": "Framer",
+      "network": "FirstPromoter / Partner",
+      "commission_tier": "50% recurring (12 months)",
+      "official_url": "https://www.framer.com/pricing",
+      "affiliate_url": "https://www.framer.com/pricing",
+      "switch_pitch": "Fast visual web publishing from $5-$30/site/mo."
+    },
+    "linear": {
+      "name": "Linear",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://linear.app/pricing",
+      "affiliate_url": "https://linear.app/pricing",
+      "switch_pitch": "1-seat scaling ($10/seat annual) with zero 3-seat or 5-seat bucket traps."
+    },
+    "obsidian-commercial": {
+      "name": "Obsidian Commercial",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://obsidian.md/pricing",
+      "affiliate_url": "https://obsidian.md/pricing",
+      "switch_pitch": "Local-first Markdown ($0 commercial use since Feb 2025; Sync $4-$8/mo)."
+    },
+    "basecamp": {
+      "name": "Basecamp",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://basecamp.com/pricing",
+      "affiliate_url": "https://basecamp.com/pricing",
+      "switch_pitch": "$15/employee/mo (free guests) or $299/mo flat Pro Unlimited cap."
+    },
+    "crisp-chat": {
+      "name": "Crisp",
+      "network": "Crisp Affiliate",
+      "commission_tier": "20% recurring",
+      "official_url": "https://crisp.chat/en/pricing/",
+      "affiliate_url": "https://crisp.chat/en/pricing/",
+      "switch_pitch": "Flat $95/mo (4 seats) or $295/mo (20+ seats) workspace — zero per-resolution AI tax."
+    },
+    "chatwoot": {
+      "name": "Chatwoot Cloud",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://www.chatwoot.com/pricing",
+      "affiliate_url": "https://www.chatwoot.com/pricing",
+      "switch_pitch": "$19/agent/mo cloud or $0 open-source self-hosted omnichannel inbox."
+    },
+    "plain-support": {
+      "name": "Plain",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://www.plain.com/pricing",
+      "affiliate_url": "https://www.plain.com/pricing",
+      "switch_pitch": "Slack/Teams/Linear B2B support without $0.99/ticket AI resolution tolls."
+    },
+    "tally-forms": {
+      "name": "Tally",
+      "network": "Tally Affiliate",
+      "commission_tier": "20% recurring",
+      "official_url": "https://tally.so/pricing",
+      "affiliate_url": "https://tally.so/pricing",
+      "switch_pitch": "Unlimited forms & unlimited submissions Free ($0); Pro is $29/mo flat workspace."
+    },
+    "fillout": {
+      "name": "Fillout",
+      "network": "PartnerProgram",
+      "commission_tier": "20% recurring",
+      "official_url": "https://www.fillout.com/pricing",
+      "affiliate_url": "https://www.fillout.com/pricing",
+      "switch_pitch": "1,000 free responses/mo + native Airtable/Notion forms."
+    },
+    "make-com": {
+      "name": "Make",
+      "network": "Impact / Make Partner",
+      "commission_tier": "20% recurring (24 months)",
+      "official_url": "https://www.make.com/en/pricing",
+      "affiliate_url": "https://www.make.com/en/pricing",
+      "switch_pitch": "10,000 operations/mo from $9-$29/mo — ~70% lower TCO than Zapier."
+    },
+    "n8n-cloud": {
+      "name": "n8n Cloud",
+      "network": "PartnerStack / n8n Affiliate",
+      "commission_tier": "30% recurring (12 months)",
+      "official_url": "https://n8n.io/pricing/",
+      "affiliate_url": "https://n8n.io/pricing/",
+      "switch_pitch": "Bills per full workflow run (not per step!), unlimited users, or $0 self-host."
+    },
+    "cloudflare-workers": {
+      "name": "Cloudflare Workers",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "affiliate_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "switch_pitch": "$5/month flat account (zero per-seat developer fees) + $0 egress R2/Pages."
+    },
+    "supabase": {
+      "name": "Supabase",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://supabase.com/pricing",
+      "affiliate_url": "https://supabase.com/pricing",
+      "switch_pitch": "$25/mo flat org Postgres + Auth + Storage without per-seat Pro charges."
+    },
+    "posthog": {
+      "name": "PostHog",
+      "network": "Direct Official",
+      "commission_tier": "Official Direct Link",
+      "official_url": "https://posthog.com/pricing",
+      "affiliate_url": "https://posthog.com/pricing",
+      "switch_pitch": "1M events + 5k replays/mo Free every month; $0 seat cost for entire team."
+    },
+    "bitwarden-teams": {
+      "name": "Bitwarden Teams",
+      "network": "Impact / Bitwarden",
+      "commission_tier": "25% referral",
+      "official_url": "https://bitwarden.com/pricing/business/",
+      "affiliate_url": "https://bitwarden.com/pricing/business/",
+      "switch_pitch": "Open-source password manager at $4/user/mo (Enterprise SSO $6/user/mo)."
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-11-26T11:30:59Z",
+  "tracked_count": 100,
+  "live_probed_count": 3,
+  "snapshots": {
+    "salesforce-sales-cloud": {
+      "slug": "salesforce-sales-cloud",
+      "pricing_url": "https://www.salesforce.com/sales/pricing/",
+      "checked_at": "2026-11-26T10:26:44Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "67762f05b36e4f29",
+      "detected_usd_prices": [
+        25.0,
+        25.0,
+        100.0,
+        100.0,
+        195.0,
+        195.0,
+        395.0,
+        395.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Salesforce Sales Pricing | Salesforce Skip to content Dreamforce Sales Keynote: See how the #1 CRM works for you across the entire sales cycle. Watch now Sales Pricing Unleash growth with fully customizable sales force automation software. Choose the right suite for your needs. Currency converter US Dollar (USD) Australian Dollar (AUD) British Pound (GBP) Euro (EUR) Japanese Yen (JPY) Swedish Krona (SEK) Starter Suite The smart CRM suite with even more sales, service, marketing – plus commerce. $ 25 USD/User/mo (Billed monthly or annually) $ 25 USD/User/mo (Billed monthly or annually) 25 € EUR/User/mo (Billed monthly or annually) AU$ 35 AUD/User/mo (Billed monthly or annually) 3,000 円 JPY/User/mo (Billed monthly or annually) 250 kr SEK/User/mo (Billed monthly or annually) GBP/User/mo (Billed monthly or annually) Lead, Account, Contact, and Opportunity Management Built-in Sales Flows and Lead Routing AI Automatically Syncs Emails, Events, and Contacts Dynamic Email Marketing and Analytics Try for free Pro Suite The flexible CRM suite with more automation and customization across sales, service, marketing, and commerce. $ 100 USD/User/mo (Billed annually) $ 100 USD/User/mo (Billed an"
+    },
+    "hubspot-sales-hub": {
+      "slug": "hubspot-sales-hub",
+      "pricing_url": "https://www.hubspot.com/pricing/sales",
+      "checked_at": "2026-11-26T10:26:44Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "4946a854611c0e0b",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Sales Software Pricing | HubSpot"
+    },
+    "pipedrive": {
+      "slug": "pipedrive",
+      "pricing_url": "https://www.pipedrive.com/en/pricing",
+      "checked_at": "2026-11-26T10:26:44Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f975c6c57d0882be",
+      "detected_usd_prices": [
+        32.5,
+        16.0,
+        13.33,
+        41.0,
+        32.5,
+        400.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "CRM Pricing Plans | Affordable CRM Software Costs | Pipedrive Skip to main content Features Pipeline management Lead management Sales automation Email sync and tracking Reporting and analytics Meeting intelligence Pipedrive MCP Pipedrive AI LeadBooster Projects Integrations and Marketplace Mobile CRM app WhatsApp Business integration Email marketing Security and permissions management Why Pipedrive HubSpot Salesforce Monday.com See all comparisons Tiffany Largie AI Bees Big Dog Solar See all case studies Real estate Travel agency Information technology See all industries Contact managers Lead managers Designers See all roles Resources About us Jobs Newsroom Partner Status Contact support Onboarding Knowledge base Blog Learn CRM Hub Developers Downloadable Contact sales Pricing All categories Marketplace apps Blog Knowledge Base Academy All results : 0 No results found. English Čeština Deutsch Eesti Español Français Magyar Bahasa Indonesia Italiano Japanese (日本語) Korean (한국어) Latviešu valoda Nederlands Norsk Polski Português (BR) Română Русский Suomi Svenska ภาษาไทย Türkçe Українська Chinese (繁體中文) Log in Try it free Plans built to help you close more deals, faster Free 14-day trial"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copper Pricing, Seat Minimums &amp; 12-Month TCO | SaaS Shrinkflation Watch</title>
+  <meta name="description" content="Copper (Professional) 2026 renewal audit: 5-seat ($3,540/yr), 10-seat ($7,080/yr), and 25-seat ($17,700/yr) TCO vs leaner alternatives." />
+  <link rel="canonical" href="https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/tools/copper-crm.html" />
+  <link rel="alternate" type="application/atom+xml" title="SaaS Shrinkflation Watch Atom Feed" href="../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Copper Pricing &amp; Seat Cost — Renewal &amp; Alternative Audit" />
+  <meta property="og:description" content="Copper (Professional) 2026 renewal audit: 5-seat ($3,540/yr), 10-seat ($7,080/yr), and 25-seat ($17,700/yr) TCO vs leaner alternatives." />
+  <meta property="og:url" content="https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/tools/copper-crm.html" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0ZLS15LNQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0ZLS15LNQ');
+    document.addEventListener('click', function(e) {
+      var el = e.target && e.target.closest ? e.target.closest('a, button') : null;
+      if (!el || typeof gtag !== 'function') return;
+      var label = (el.textContent || '').trim().slice(0, 60);
+      var href = el.getAttribute('href') || '';
+      if (el.id || (href && (href.indexOf('http') === 0 || href.indexOf('mailto:') === 0))) {
+        gtag('event', 'cta_engagement', {
+          element_id: el.id || 'link',
+          element_text: label,
+          link_url: href,
+          page_path: location.pathname
+        });
+      }
+    });
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Copper annual cost for 5, 10, and 25 seats",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Copper's Professional tier (annual commitment), estimated 12-month spend is $3,540/year for 5 seats ($4,140/year on monthly billing), $7,080/year for 10 seats, and $17,700/year for 25 seats, excluding custom enterprise add-ons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Copper enforce seat minimums or tier caps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Copper allows 1-seat entry on its primary paid tier without a multi-seat minimum floor. Free tier status: Trial Only. Packaging & AI policy: Starter plan caps contact records at 2,500; Pro lifts cap to 15,000. (Google Workspace native AI email assist included on Pro)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Leaner alternatives to Copper",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Procurement teams benchmarking Copper ($7,080/yr for 10 seats) commonly evaluate Attio ($3,480/yr, saving $3,600/yr at 10 seats); folk ($2,400/yr, saving $4,680/yr at 10 seats); Pipedrive ($4,680/yr, saving $2,400/yr at 10 seats). Always verify live feature parity on official vendor pages."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand-link" id="nav-brand">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>SaaS Shrinkflation Watch</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html?tool=copper-crm#tco-calculator" id="nav-tco">Seat Calculator</a>
+        <a href="../index.html#browse-all-profiles" id="nav-directory">100-SaaS Directory</a>
+        <a href="../api/v1/changes.json" id="nav-json-api">JSON API</a>
+        <a href="../feed.xml" id="nav-rss-feed">Atom Feed</a>
+        <a href="mailto:chaochenxuanhua@gmail.com?subject=Price-Hike%20Alert%20Request%3A%20Copper&amp;body=Please%20notify%20our%20team%20when%20pricing%2C%20seat%20minimums%2C%20or%20AI%20credit%20caps%20change%20for%20Copper%20%28https%3A//www.copper.com/pricing%29." class="nav-cta" id="nav-alert-cta">Get Price-Hike Alerts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <a href="../index.html">All 100 SaaS Tools</a>
+      <span>/</span>
+      <a href="../index.html?category=CRM%20%26%20Sales">CRM &amp; Sales</a>
+      <span>/</span>
+      <span>Copper</span>
+    </nav>
+
+    <section class="hero-header">
+      <h1>Copper Pricing &amp; Seat Cost</h1>
+      <p class="hero-sub">Compare Copper (Copper CRM, Inc.) 5-to-50 seat annual TCO, seat-minimum rules, and leaner switches.</p>
+      <div class="profile-cta-bar">
+        <a href="../index.html?tool=copper-crm" class="btn-primary" id="cta-open-calculator">Open Interactive Seat Calculator for Copper</a>
+        <a href="https://web.archive.org/web/*/https://www.copper.com/pricing" target="_blank" rel="noopener noreferrer" class="btn-outline" id="cta-wayback-verify">Wayback Pricing Archive</a>
+        <a href="https://www.copper.com/pricing" target="_blank" rel="noopener noreferrer" class="btn-outline" id="cta-official-pricing">Official Pricing Page</a>
+        <a href="mailto:chaochenxuanhua@gmail.com?subject=Price-Hike%20Alert%20Request%3A%20Copper&amp;body=Please%20notify%20our%20team%20when%20pricing%2C%20seat%20minimums%2C%20or%20AI%20credit%20caps%20change%20for%20Copper%20%28https%3A//www.copper.com/pricing%29." class="btn-outline" id="cta-watch-alerts">Alert Me on Renewal Changes</a>
+      </div>
+    </section>
+
+    <section class="panel profile-section" aria-labelledby="matrix-heading">
+      <h2 id="matrix-heading">12-Month Team Cost &amp; Leaner Alternative Matrix (USD)</h2>
+      <p class="profile-section-sub">Pre-computed annual contract TCO at 5, 10, 25, and 50 active seats including mandatory seat floors and step buckets.</p>
+      <div class="table-wrap">
+        <table class="saas-table">
+          <thead>
+            <tr>
+              <th>Product &amp; Tier</th>
+              <th>5 Seats / Yr</th>
+              <th>10 Seats / Yr</th>
+              <th>25 Seats / Yr</th>
+              <th>50 Seats / Yr</th>
+              <th>Verify</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="prod-title">Copper (Incumbent)</div>
+                <div class="prod-vendor">Professional &middot; $59/mo annual ($69 monthly)</div>
+              </td>
+              <td class="num"><div class="mono"><strong>$3,540/yr</strong></div><div class="prod-vendor">Monthly flex: $4,140/yr</div></td><td class="num"><div class="mono"><strong>$7,080/yr</strong></div><div class="prod-vendor">Monthly flex: $8,280/yr</div></td><td class="num"><div class="mono"><strong>$17,700/yr</strong></div><div class="prod-vendor">Monthly flex: $20,700/yr</div></td><td class="num"><div class="mono"><strong>$35,400/yr</strong></div><div class="prod-vendor">Monthly flex: $41,400/yr</div></td>
+              <td><a href="https://www.copper.com/pricing" target="_blank" rel="noopener noreferrer" class="btn-outline" id="incumbent-official-link">Current List</a></td>
+            </tr>
+            <tr><td><div class="alt-name-line"><a href="attio.html" class="prod-title">Attio</a><span class="disclosure-tag">Disclosure</span></div><div class="prod-vendor">Plus &middot; No seat minimums, free up to 3 seats, flexible CRM objects ($29/seat Plus).</div></td><td class="num"><div class="mono">$1,740/yr</div><div class="savings-pill is-positive">Save $1,800/yr</div></td><td class="num"><div class="mono">$3,480/yr</div><div class="savings-pill is-positive">Save $3,600/yr</div></td><td class="num"><div class="mono">$8,700/yr</div><div class="savings-pill is-positive">Save $9,000/yr</div></td><td class="num"><div class="mono">$17,400/yr</div><div class="savings-pill is-positive">Save $18,000/yr</div></td><td><a href="https://attio.com/pricing" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" id="outbound-alt-attio">Official Pricing</a></td></tr><tr><td><div class="alt-name-line"><a href="folk-crm.html" class="prod-title">folk</a><span class="disclosure-tag">Disclosure</span></div><div class="prod-vendor">Standard &middot; Clean Notion-like relationship CRM at $20/user/mo annual.</div></td><td class="num"><div class="mono">$1,200/yr</div><div class="savings-pill is-positive">Save $2,340/yr</div></td><td class="num"><div class="mono">$2,400/yr</div><div class="savings-pill is-positive">Save $4,680/yr</div></td><td class="num"><div class="mono">$6,000/yr</div><div class="savings-pill is-positive">Save $11,700/yr</div></td><td class="num"><div class="mono">$12,000/yr</div><div class="savings-pill is-positive">Save $23,400/yr</div></td><td><a href="https://www.folk.app/pricing" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" id="outbound-alt-folk-crm">Official Pricing</a></td></tr><tr><td><div class="alt-name-line"><a href="pipedrive.html" class="prod-title">Pipedrive</a><span class="disclosure-tag">Disclosure</span></div><div class="prod-vendor">Advanced / Professional &middot; Fast deal pipeline without $1,500-$3,000 mandatory onboarding fees.</div></td><td class="num"><div class="mono">$2,340/yr</div><div class="savings-pill is-positive">Save $1,200/yr</div></td><td class="num"><div class="mono">$4,680/yr</div><div class="savings-pill is-positive">Save $2,400/yr</div></td><td class="num"><div class="mono">$11,700/yr</div><div class="savings-pill is-positive">Save $6,000/yr</div></td><td class="num"><div class="mono">$23,400/yr</div><div class="savings-pill is-positive">Save $12,000/yr</div></td><td><a href="https://www.pipedrive.com/en/pricing" target="_blank" rel="nofollow sponsored noopener" class="btn-outline" id="outbound-alt-pipedrive">Official Pricing</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="disclosure-footnote">
+        Transparency Disclosure: Alternative outbound buttons use <code>rel="nofollow sponsored noopener"</code> and resolve to official vendor pricing pages.
+      </p>
+    </section>
+
+    <section class="panel profile-section" aria-labelledby="rules-heading">
+      <h2 id="rules-heading">Packaging, Seat Floor &amp; AI Credit Rules</h2>
+      <p class="profile-section-sub">Structural contract terms that affect renewal true-ups beyond headline per-user list rates.</p>
+      <div class="spec-grid">
+        <div class="spec-cell">
+          <div class="metric-label">Minimum Billed Seats</div>
+          <div class="metric-value">1 seat(s)</div>
+          <div class="metric-sub">Free Tier: <strong>Trial Only</strong></div>
+        </div>
+        <div class="spec-cell">
+          <div class="metric-label">Annual vs Monthly List Rate</div>
+          <div class="metric-value">$59 / $69</div>
+          <div class="metric-sub">Prior baseline: $59/mo</div>
+        </div>
+        <div class="spec-cell">
+          <div class="metric-label">AI Metering &amp; Packaging</div>
+          <div class="prod-title">Google Workspace native AI email assist included on Pro</div>
+          <div class="metric-sub">Starter plan caps contact records at 2,500; Pro lifts cap to 15,000.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel profile-section" aria-labelledby="history-heading">
+      <h2 id="history-heading">Verified Pricing &amp; Packaging Shift Log</h2>
+      <p class="profile-section-sub">Factual changelog of documented list price updates, seat minimums, free-tier cuts, and Wayback CDX snapshots.</p>
+      <div class="diff-timeline"><div class="diff-entry"><div class="diff-headline">Tracked Baseline Profile (Professional)</div><p class="diff-note-p">Starter plan caps contact records at 2,500; Pro lifts cap to 15,000.</p><div class="diff-links"><a href="https://web.archive.org/web/*/https://www.copper.com/pricing" target="_blank" rel="noopener noreferrer" id="wb-baseline">Inspect Historical Captures on Wayback Machine</a><a href="https://www.copper.com/pricing" target="_blank" rel="noopener noreferrer">Official Pricing Page</a><a href="https://www.copper.com/resources/product-updates" target="_blank" rel="noopener noreferrer">Official Changelog</a></div></div></div>
+    </section>
+
+    <section class="panel profile-section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently Asked Procurement Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Copper annual cost for 5, 10, and 25 seats</h3>
+          <p>On Copper&#x27;s Professional tier (annual commitment), estimated 12-month spend is $3,540/year for 5 seats ($4,140/year on monthly billing), $7,080/year for 10 seats, and $17,700/year for 25 seats, excluding custom enterprise add-ons.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does Copper enforce seat minimums or tier caps?</h3>
+          <p>Copper allows 1-seat entry on its primary paid tier without a multi-seat minimum floor. Free tier status: Trial Only. Packaging &amp; AI policy: Starter plan caps contact records at 2,500; Pro lifts cap to 15,000. (Google Workspace native AI email assist included on Pro).</p>
+        </div>
+        <div class="faq-item">
+          <h3>Leaner alternatives to Copper</h3>
+          <p>Procurement teams benchmarking Copper ($7,080/yr for 10 seats) commonly evaluate Attio ($3,480/yr, saving $3,600/yr at 10 seats); folk ($2,400/yr, saving $4,680/yr at 10 seats); Pipedrive ($4,680/yr, saving $2,400/yr at 10 seats). Always verify live feature parity on official vendor pages.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel profile-section" aria-labelledby="peers-heading">
+      <h2 id="peers-heading">More CRM &amp; Sales Pricing Profiles</h2>
+      <p class="profile-section-sub">Audit peer tools in the CRM &amp; Sales category or return to the full 100-SaaS comparison ledger.</p>
+      <div class="peer-links">
+        <a href="apollo-io.html" class="peer-link">Apollo.io</a><a href="attio.html" class="peer-link">Attio</a><a href="cal-com.html" class="peer-link">Cal.com</a><a href="calendly.html" class="peer-link">Calendly</a><a href="clay-com.html" class="peer-link">Clay</a><a href="close-crm.html" class="peer-link">Close</a><a href="docusign.html" class="peer-link">DocuSign</a><a href="folk-crm.html" class="peer-link">folk</a><a href="freshsales.html" class="peer-link">Freshsales</a><a href="gong-io.html" class="peer-link">Gong</a><a href="hubspot-sales-hub.html" class="peer-link">HubSpot Sales Hub</a><a href="instantly-ai.html" class="peer-link">Instantly</a><a href="lemlist.html" class="peer-link">lemlist</a><a href="loom.html" class="peer-link">Loom</a><a href="pandadoc.html" class="peer-link">PandaDoc</a><a href="pipedrive.html" class="peer-link">Pipedrive</a><a href="salesforce-sales-cloud.html" class="peer-link">Salesforce Sales Cloud</a><a href="savvycal.html" class="peer-link">SavvyCal</a><a href="zoho-crm.html" class="peer-link">Zoho CRM</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-stats">
+        <span>Snapshot Hash: <strong class="mono">22a05d8a73b7ec1a</strong></span>
+        <span>Updated: <strong class="mono">2026-11-26T11:30:59Z</strong></span>
+      </div>
+      <div>
+        <a href="../index.html">100-SaaS TCO Hub</a>
+        <span> &middot; </span>
+        <a href="../sitemap.xml">Sitemap</a>
+        <span> &middot; </span>
+        <a href="mailto:chaochenxuanhua@gmail.com" id="footer-contact">Watch Desk</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

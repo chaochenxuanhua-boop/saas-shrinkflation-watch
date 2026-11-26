@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS Price Hike &amp; Shrinkflation Watch — 100-Tool TCO &amp; Renewal Diffs</title>
+  <meta name="description" content="Audit 100 B2B SaaS pricing models, seat-minimum traps, free-tier cuts, and AI credit caps. Compare 12-month renewal TCO against leaner alternatives with Wayback Machine verification." />
+  <link rel="canonical" href="https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/" />
+  <link rel="alternate" type="application/atom+xml" title="SaaS Shrinkflation Watch Atom Feed" href="feed.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SaaS Price Hike &amp; Shrinkflation Watch" />
+  <meta property="og:description" content="Factual B2B SaaS pricing &amp; packaging tracker across 100 tools with 12-month seat TCO calculator and Wayback verification." />
+  <meta property="og:url" content="https://chaochenxuanhua-boop.github.io/saas-shrinkflation-watch/" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0ZLS15LNQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F0ZLS15LNQ');
+    document.addEventListener('click', function(e) {
+      var el = e.target && e.target.closest ? e.target.closest('a, button') : null;
+      if (!el || typeof gtag !== 'function') return;
+      var label = (el.textContent || '').trim().slice(0, 60);
+      var href = el.getAttribute('href') || '';
+      if (el.id || (href && (href.indexOf('http') === 0 || href.indexOf('mailto:') === 0))) {
+        gtag('event', 'cta_engagement', {
+          element_id: el.id || 'link',
+          element_text: label,
+          link_url: href,
+          page_path: location.pathname
+        });
+      }
+    });
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand-link" id="nav-brand">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>SaaS Shrinkflation Watch</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#tco-calculator" id="nav-tco">TCO Calculator</a>
+        <a href="#directory-workspace" id="nav-directory">100-SaaS Ledger</a>
+        <a href="api/v1/changes.json" id="nav-json-api">JSON API</a>
+        <a href="feed.xml" id="nav-rss-feed">Atom Feed</a>
+        <a href="mailto:chaochenxuanhua@gmail.com?subject=SaaS%20Renewal%20Price-Hike%20Alert%20Subscription&body=Please%20notify%20our%20team%20when%20pricing%20or%20seat%20minimums%20change%20for%3A%20" class="nav-cta" id="nav-alert-cta">Get Price-Hike Alerts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell" id="top">
+    <div class="print-only">
+      <strong>SaaS Renewal Audit &amp; 12-Month Alternative TCO Brief</strong>
+      <div id="print-timestamp" class="mono"></div>
+    </div>
+
+    <section class="hero-header">
+      <h1>SaaS Price Hike &amp; Shrinkflation Watch</h1>
+      <p class="hero-sub">Benchmark 12-month seat TCO across 100 B2B SaaS tools and audit verified packaging shifts via Wayback snapshots.</p>
+    </section>
+
+    <!-- Above-the-Fold Tool 1: Interactive Team Seat & Shrinkflation TCO Calculator -->
+    <section class="panel tco-section" id="tco-calculator" aria-labelledby="tco-heading">
+      <div class="section-head">
+        <h2 id="tco-heading">Team Seat &amp; Shrinkflation TCO Calculator</h2>
+        <div class="preset-row" id="preset-buttons" aria-label="Quick audit presets">
+          <span class="preset-label">Presets:</span>
+          <button type="button" class="chip-btn is-active" data-preset-slug="figma" id="preset-figma">Figma</button>
+          <button type="button" class="chip-btn" data-preset-slug="monday-work" id="preset-monday">monday.com</button>
+          <button type="button" class="chip-btn" data-preset-slug="intercom" id="preset-intercom">Intercom</button>
+          <button type="button" class="chip-btn" data-preset-slug="hubspot-sales-hub" id="preset-hubspot">HubSpot Sales</button>
+          <button type="button" class="chip-btn" data-preset-slug="canva-teams" id="preset-canva">Canva Teams</button>
+          <button type="button" class="chip-btn" data-preset-slug="google-workspace" id="preset-gws">Google Workspace</button>
+          <button type="button" class="chip-btn" data-preset-slug="zapier" id="preset-zapier">Zapier</button>
+          <button type="button" class="chip-btn" data-preset-slug="zendesk" id="preset-zendesk">Zendesk</button>
+        </div>
+      </div>
+
+      <div class="tco-grid">
+        <div class="tco-controls">
+          <div class="field-group">
+            <label class="field-label" for="calc-product-select">Incumbent SaaS Tool (100 Tracked)</label>
+            <select id="calc-product-select" class="form-control"></select>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="calc-seats-input">Active Team Headcount (Seats)</label>
+            <input type="number" id="calc-seats-input" class="form-control num" min="1" max="1000" step="1" value="6" />
+            <div class="seat-quick-row">
+              <button type="button" class="chip-btn" data-seat-val="2" id="seat-btn-2">2</button>
+              <button type="button" class="chip-btn is-active" data-seat-val="6" id="seat-btn-6">6</button>
+              <button type="button" class="chip-btn" data-seat-val="10" id="seat-btn-10">10</button>
+              <button type="button" class="chip-btn" data-seat-val="25" id="seat-btn-25">25</button>
+              <button type="button" class="chip-btn" data-seat-val="50" id="seat-btn-50">50</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Billing Commitment</span>
+            <div class="cycle-toggle" role="group" aria-label="Billing cycle">
+              <button type="button" class="cycle-btn is-active" data-cycle="annual" id="cycle-annual">Annual Contract</button>
+              <button type="button" class="cycle-btn" data-cycle="monthly" id="cycle-monthly">Monthly Flex</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tco-results">
+          <div class="incumbent-summary">
+            <div>
+              <div class="metric-label">12-Month Incumbent TCO</div>
+              <div class="metric-value" id="metric-annual-tco">$0</div>
+              <div class="metric-sub" id="metric-tier-detail">Loading tier...</div>
+            </div>
+            <div>
+              <div class="metric-label">Billed vs Active Seats</div>
+              <div class="metric-value" id="metric-billed-seats">6 / 6</div>
+              <div class="metric-sub" id="metric-seat-note">1-seat linear scaling</div>
+            </div>
+            <div>
+              <div class="metric-label">Renewal Delta vs Prior List</div>
+              <div class="metric-value" id="metric-renewal-delta">$0</div>
+              <div class="metric-sub" id="metric-ai-policy">Checking AI metering...</div>
+            </div>
+          </div>
+
+          <div class="trap-banner" id="seat-trap-banner" hidden></div>
+
+          <div>
+            <h3 class="alt-list-title" id="alt-matrix-heading">Leaner Switch Matrix (12-Month Net USD Savings)</h3>
+            <div class="alt-rows" id="alt-matrix-rows"></div>
+          </div>
+
+          <div class="tco-actions">
+            <div class="tco-actions-left">
+              <a href="mailto:chaochenxuanhua@gmail.com" class="btn-primary" id="btn-watch-stack">Monitor This Stack for Price Hikes</a>
+              <button type="button" class="btn-outline" id="btn-print-brief">Export Renewal Brief (PDF)</button>
+              <a href="tools/figma.html" class="btn-outline" id="btn-incumbent-profile">Full Tool Profile</a>
+              <a href="https://web.archive.org/" target="_blank" rel="noopener noreferrer" class="btn-outline" id="btn-incumbent-wayback">Verify Pricing on Wayback</a>
+            </div>
+            <p class="disclosure-footnote" id="partner-disclosure-note">
+              Links carry <code>rel="nofollow sponsored noopener"</code> and point directly to official vendor pricing pages.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tool 2: Instant Search, Category / Shift Filter & 100-Product / 32-Event Ledger -->
+    <section class="panel directory-section" id="directory-workspace" aria-labelledby="ledger-heading">
+      <div class="section-head">
+        <h2 id="ledger-heading">SaaS Pricing &amp; Shrinkflation Ledger</h2>
+        <div class="result-counter" id="result-counter">Showing 100 products</div>
+      </div>
+
+      <div class="filter-bar">
+        <input
+          type="search"
+          id="search-input"
+          class="form-control"
+          placeholder="Search 100 SaaS tools, vendors, AI credit caps, or lean alternatives..."
+          aria-label="Search SaaS products and pricing shifts"
+        />
+        <select id="category-filter" class="form-control" aria-label="Filter by SaaS category">
+          <option value="ALL">All 5 Categories (100)</option>
+        </select>
+        <select id="change-type-filter" class="form-control" aria-label="Filter by shrinkflation classification">
+          <option value="ALL">All Classifications</option>
+          <option value="HAS_SHIFT">Has Verified Shift Diff</option>
+          <option value="PRICE_HIKE">PRICE_HIKE (List Increase)</option>
+          <option value="SEAT_MINIMUM_TRAP">SEAT_MINIMUM_TRAP (Seat Floors)</option>
+          <option value="FREE_TIER_CUT">FREE_TIER_CUT (Free Plan Cut)</option>
+          <option value="FEATURE_PAYWALLED">FEATURE_PAYWALLED (Tier Gating)</option>
+          <option value="AI_CREDIT_CAP">AI_CREDIT_CAP (Metered AI)</option>
+        </select>
+        <label class="checkbox-filter" for="seat-min-only">
+          <input type="checkbox" id="seat-min-only" />
+          <span>Min &gt;= 2 seats only</span>
+        </label>
+      </div>
+
+      <div class="view-tabs">
+        <div class="tab-group" role="tablist">
+          <button type="button" class="tab-btn is-active" data-view-mode="products" id="tab-products" role="tab" aria-selected="true">All Tracked SaaS (100)</button>
+          <button type="button" class="tab-btn" data-view-mode="changes" id="tab-changes" role="tab" aria-selected="false">Historical Shift Timeline (<span id="stat-shift-count">32</span>)</button>
+        </div>
+        <button type="button" class="chip-btn" id="btn-reset-filters">Reset Filters</button>
+      </div>
+
+      <div class="table-wrap" id="products-table-view">
+        <table class="saas-table">
+          <thead>
+            <tr>
+              <th>Product &amp; Vendor</th>
+              <th>Category</th>
+              <th>Primary Tier (Annual / Mo)</th>
+              <th>Seat Rule</th>
+              <th>Free Tier</th>
+              <th>Latest Shift</th>
+              <th>Audit Actions</th>
+            </tr>
+          </thead>
+          <tbody id="saas-table-body"></tbody>
+        </table>
+      </div>
+
+      <div class="changes-feed" id="changes-timeline-view" hidden></div>
+    </section>
+
+    <!-- Open Data Feeds & Procurement / Sponsor Desk -->
+    <section class="lower-grid" aria-label="Open data APIs and alert desk">
+      <div class="panel info-panel">
+        <h2>Open JSON API, Atom Feed &amp; Daily Briefs</h2>
+        <p>Automate renewal watchlists in Slack, n8n, or procurement spreadsheets with zero authentication.</p>
+        <div class="api-links-list">
+          <div class="api-item">
+            <span>Public Changes REST JSON (v1)</span>
+            <a href="api/v1/changes.json" class="mono" id="link-api-v1">api/v1/changes.json</a>
+          </div>
+          <div class="api-item">
+            <span>Atom 1.0 Syndication Feed (RSS Readers / Slack)</span>
+            <a href="feed.xml" class="mono" id="link-atom-xml">feed.xml</a>
+          </div>
+          <div class="api-item">
+            <span>Full 100-Product Pricing &amp; Seat Matrix JSON</span>
+            <a href="data/saas_database.json" class="mono" id="link-full-db">data/saas_database.json</a>
+          </div>
+          <div class="api-item">
+            <span>Daily Show HN / Bluesky / Shorts Digest JSON</span>
+            <a href="data/daily_social_digest.json" class="mono" id="link-daily-digest">data/daily_social_digest.json</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel info-panel">
+        <h2>Procurement Alert Desk &amp; Newsletter Sponsorship</h2>
+        <p>Request custom renewal tracking for your vendor list, submit a Wayback-verified SaaS pricing diff, or inquire about sponsoring our weekly procurement digest.</p>
+        <div class="api-links-list">
+          <div class="api-item">
+            <span>Submit a Verified SaaS Price Hike / Diff</span>
+            <a href="mailto:chaochenxuanhua@gmail.com?subject=Submit%20Verified%20SaaS%20Pricing%20Shift&body=SaaS%20Product%3A%20%0AOfficial%20Pricing%20URL%3A%20%0ABefore%20vs%20After%3A%20%0AWayback%20Snapshot%20URL%3A%20" id="cta-submit-tip">Submit Evidence</a>
+          </div>
+          <div class="api-item">
+            <span>Weekly CFO / IT Procurement Digest Sponsorship</span>
+            <a href="mailto:chaochenxuanhua@gmail.com?subject=SaaS%20Price%20Watch%20-%20Newsletter%20Sponsor%20Inquiry&body=Company%20%2F%20Product%3A%20%0ATarget%20SaaS%20Category%3A%20%0ATransparent%20Pricing%20URL%3A%20" id="cta-sponsor-desk">Sponsor Inquiry</a>
+          </div>
+          <div class="api-item">
+            <span>Partner Switch Matrix Configuration</span>
+            <a href="data/affiliate_config.json" class="mono" id="link-affiliate-cfg">data/affiliate_config.json</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <details class="panel methodology-details">
+      <summary>Methodology, Anti-False-Positive Diff Rules &amp; Editorial Independence</summary>
+      <div class="methodology-body">
+        <div>
+          <strong>1. Anti-False-Positive USD Normalization</strong>
+          <p>Daily probes send explicit <code>en-US</code> and <code>USD</code> request headers and strip localized currency switchers (EUR/GBP/JPY/CAD), cookie banners, and session timestamps so geo-IP variance never triggers false alerts.</p>
+        </div>
+        <div>
+          <strong>2. Seat-Bucket &amp; Shrinkflation Modeling</strong>
+          <p>Beyond headline per-seat rates, our TCO engine models mandatory minimum seats (2, 3, 5, or 10 seats), rigid step-buckets (paying for 10 seats when licensing 6 users), and metered AI credit/resolution surcharges.</p>
+        </div>
+        <div>
+          <strong>3. Non-Defamatory Verification Policy</strong>
+          <p>All entries summarize publicly published USD list tiers and link directly to both the vendor's official pricing page and Internet Archive Wayback snapshots. Custom enterprise order forms vary; always confirm live quotes directly with the vendor.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="panel browse-directory" id="browse-all-profiles" open>
+      <summary>Browse All 100 SaaS Pricing &amp; Shrinkflation Profiles</summary>
+      <!-- BEGIN_STATIC_TOOL_DIRECTORY -->
+      <div class="browse-cat-grid">
+        <div class="browse-cat-col"><h3>CRM &amp; Sales</h3><ul class="browse-link-list"><li><a href="tools/apollo-io.html">Apollo.io ($79)</a></li><li><a href="tools/attio.html">Attio ($29)</a></li><li><a href="tools/cal-com.html">Cal.com ($15)</a></li><li><a href="tools/calendly.html">Calendly ($16)</a></li><li><a href="tools/clay-com.html">Clay ($314)</a></li><li><a href="tools/close-crm.html">Close ($99)</a></li><li><a href="tools/copper-crm.html">Copper ($59)</a></li><li><a href="tools/docusign.html">DocuSign ($40)</a></li><li><a href="tools/folk-crm.html">folk ($20)</a></li><li><a href="tools/freshsales.html">Freshsales ($39)</a></li><li><a href="tools/gong-io.html">Gong ($135)</a></li><li><a href="tools/hubspot-sales-hub.html">HubSpot Sales Hub ($90)</a></li><li><a href="tools/instantly-ai.html">Instantly ($77.60)</a></li><li><a href="tools/lemlist.html">lemlist ($79)</a></li><li><a href="tools/loom.html">Loom ($20)</a></li><li><a href="tools/pandadoc.html">PandaDoc ($49)</a></li><li><a href="tools/pipedrive.html">Pipedrive ($39)</a></li><li><a href="tools/salesforce-sales-cloud.html">Salesforce Sales Cloud ($165)</a></li><li><a href="tools/savvycal.html">SavvyCal ($12)</a></li><li><a href="tools/zoho-crm.html">Zoho CRM ($23)</a></li></ul></div>
+        <div class="browse-cat-col"><h3>Email &amp; Marketing</h3><ul class="browse-link-list"><li><a href="tools/activecampaign.html">ActiveCampaign ($79)</a></li><li><a href="tools/ahrefs.html">Ahrefs ($208)</a></li><li><a href="tools/beehiiv.html">beehiiv ($43)</a></li><li><a href="tools/brevo.html">Brevo ($16)</a></li><li><a href="tools/buffer.html">Buffer ($10)</a></li><li><a href="tools/customer-io.html">Customer.io ($100)</a></li><li><a href="tools/framer.html">Framer ($30)</a></li><li><a href="tools/hootsuite.html">Hootsuite ($99)</a></li><li><a href="tools/kit-convertkit.html">Kit (ConvertKit) ($79)</a></li><li><a href="tools/klaviyo.html">Klaviyo ($100)</a></li><li><a href="tools/loops-so.html">Loops ($49)</a></li><li><a href="tools/mailchimp.html">Mailchimp ($100)</a></li><li><a href="tools/mailerlite.html">MailerLite ($22.50)</a></li><li><a href="tools/postmark.html">Postmark ($15)</a></li><li><a href="tools/resend.html">Resend ($20)</a></li><li><a href="tools/semrush.html">Semrush ($117.33)</a></li><li><a href="tools/sprout-social.html">Sprout Social ($199)</a></li><li><a href="tools/sendgrid.html">Twilio SendGrid ($19.95)</a></li><li><a href="tools/unbounce.html">Unbounce ($112)</a></li><li><a href="tools/webflow.html">Webflow ($49)</a></li></ul></div>
+        <div class="browse-cat-col"><h3>PM &amp; Docs</h3><ul class="browse-link-list"><li><a href="tools/airtable.html">Airtable ($20)</a></li><li><a href="tools/asana.html">Asana ($10.99)</a></li><li><a href="tools/confluence.html">Atlassian Confluence ($6.40)</a></li><li><a href="tools/jira.html">Atlassian Jira ($8.60)</a></li><li><a href="tools/basecamp.html">Basecamp ($15)</a></li><li><a href="tools/canva-teams.html">Canva Teams ($10)</a></li><li><a href="tools/clickup.html">ClickUp ($12)</a></li><li><a href="tools/coda.html">Coda ($30)</a></li><li><a href="tools/figma.html">Figma ($55)</a></li><li><a href="tools/google-workspace.html">Google Workspace ($14)</a></li><li><a href="tools/linear.html">Linear ($10)</a></li><li><a href="tools/microsoft-365.html">Microsoft 365 Business ($12.50)</a></li><li><a href="tools/miro.html">Miro ($16)</a></li><li><a href="tools/monday-work.html">monday.com ($12)</a></li><li><a href="tools/notion.html">Notion ($10)</a></li><li><a href="tools/obsidian-commercial.html">Obsidian Commercial ($8)</a></li><li><a href="tools/slack.html">Slack ($7.25)</a></li><li><a href="tools/smartsheet.html">Smartsheet ($19)</a></li><li><a href="tools/trello.html">Trello ($10)</a></li><li><a href="tools/zoom-workplace.html">Zoom Workplace ($13.33)</a></li></ul></div>
+        <div class="browse-cat-col"><h3>Support &amp; Forms</h3><ul class="browse-link-list"><li><a href="tools/canny-io.html">Canny ($79)</a></li><li><a href="tools/chatwoot.html">Chatwoot Cloud ($19)</a></li><li><a href="tools/crisp-chat.html">Crisp ($23.75)</a></li><li><a href="tools/fillout.html">Fillout ($40)</a></li><li><a href="tools/freshdesk.html">Freshdesk ($49)</a></li><li><a href="tools/front-app.html">Front ($59)</a></li><li><a href="tools/gorgias.html">Gorgias ($300)</a></li><li><a href="tools/helpscout.html">Help Scout ($75)</a></li><li><a href="tools/hotjar.html">Hotjar ($80)</a></li><li><a href="tools/intercom.html">Intercom ($85)</a></li><li><a href="tools/jotform.html">Jotform ($39)</a></li><li><a href="tools/paperform.html">Paperform ($49)</a></li><li><a href="tools/pendo.html">Pendo ($250)</a></li><li><a href="tools/plain-support.html">Plain ($49)</a></li><li><a href="tools/pylon-support.html">Pylon ($59)</a></li><li><a href="tools/surveymonkey.html">SurveyMonkey ($25)</a></li><li><a href="tools/tally-forms.html">Tally ($24)</a></li><li><a href="tools/tidio.html">Tidio ($49.17)</a></li><li><a href="tools/typeform.html">Typeform ($50)</a></li><li><a href="tools/zendesk.html">Zendesk Suite ($115)</a></li></ul></div>
+        <div class="browse-cat-col"><h3>DevTools &amp; Automation</h3><ul class="browse-link-list"><li><a href="tools/1password-business.html">1Password Business ($7.99)</a></li><li><a href="tools/bitwarden-teams.html">Bitwarden Teams ($4)</a></li><li><a href="tools/cloudflare-workers.html">Cloudflare Workers ($5)</a></li><li><a href="tools/cursor-business.html">Cursor Teams ($40)</a></li><li><a href="tools/datadog.html">Datadog ($46)</a></li><li><a href="tools/github-team.html">GitHub Team ($4)</a></li><li><a href="tools/gitlab.html">GitLab ($29)</a></li><li><a href="tools/make-com.html">Make ($29)</a></li><li><a href="tools/n8n-cloud.html">n8n Cloud ($20)</a></li><li><a href="tools/netlify.html">Netlify ($19)</a></li><li><a href="tools/planetscale.html">PlanetScale ($39)</a></li><li><a href="tools/posthog.html">PostHog ($0)</a></li><li><a href="tools/postman.html">Postman ($29)</a></li><li><a href="tools/railway-app.html">Railway ($20)</a></li><li><a href="tools/render-cloud.html">Render ($19)</a></li><li><a href="tools/retool.html">Retool ($50)</a></li><li><a href="tools/sentry.html">Sentry ($26)</a></li><li><a href="tools/supabase.html">Supabase ($25)</a></li><li><a href="tools/vercel.html">Vercel ($20)</a></li><li><a href="tools/zapier.html">Zapier ($69)</a></li></ul></div>
+      </div>
+      <!-- END_STATIC_TOOL_DIRECTORY -->
+    </details>
+
+    <footer class="site-footer">
+      <div class="footer-stats">
+        <span>Tracked SaaS: <strong id="stat-total-products" class="num">100</strong></span>
+        <span>Verified Shifts: <strong id="stat-total-changes" class="num">32</strong></span>
+        <span>Multi-Seat Floors: <strong id="stat-seat-traps" class="num">11</strong></span>
+        <span>Last Pipeline Build: <strong id="stat-generated-at" class="mono">--</strong></span>
+      </div>
+      <div>
+        <span>Operating Desk: <a href="mailto:chaochenxuanhua@gmail.com" id="footer-contact">SaaS Shrinkflation Watch Desk</a></span>
+        <span> &middot; </span>
+        <a href="sitemap.xml" id="footer-sitemap">Sitemap</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

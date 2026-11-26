@@ -1,0 +1,90 @@
+name: Daily SaaS Shrinkflation Watch & GitHub Pages Deploy
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      live_check:
+        description: "Probe sample live SaaS pricing pages with en-US / USD headers"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile pipeline modules
+        run: python -m py_compile pipeline/catalog_seed.py pipeline/saas_watch_swarm.py
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+
+      - name: Build SaaS database, Atom feed, and optional live snapshot check
+        env:
+          LIVE_CHECK: ${{ github.event.inputs.live_check || 'false' }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$LIVE_CHECK" = "true" ]; then
+            python pipeline/saas_watch_swarm.py --self-test --build --live-check --sample-size 12
+          else
+            python pipeline/saas_watch_swarm.py --self-test --build
+          fi
+
+      - name: Commit updated pricing snapshots if changed on schedule or manual live check
+        env:
+          LIVE_CHECK: ${{ github.event.inputs.live_check || 'false' }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$LIVE_CHECK" = "true" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/pricing_snapshots.json site/data/ site/api/v1/changes.json site/feed.xml site/sitemap.xml site/tools/ site/index.html
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(data): daily SaaS pricing snapshot & feed refresh [skip ci]"
+              git push origin HEAD:main || true
+            fi
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./site"
+
+  deploy:
+    needs: build-and-verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
