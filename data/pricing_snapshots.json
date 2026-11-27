@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-26T11:30:59Z",
+  "updated_at": "2026-11-27T07:39:00Z",
   "tracked_count": 100,
-  "live_probed_count": 3,
+  "live_probed_count": 15,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -49,6 +49,187 @@
       ],
       "detected_min_seats": 1,
       "normalized_excerpt": "CRM Pricing Plans | Affordable CRM Software Costs | Pipedrive Skip to main content Features Pipeline management Lead management Sales automation Email sync and tracking Reporting and analytics Meeting intelligence Pipedrive MCP Pipedrive AI LeadBooster Projects Integrations and Marketplace Mobile CRM app WhatsApp Business integration Email marketing Security and permissions management Why Pipedrive HubSpot Salesforce Monday.com See all comparisons Tiffany Largie AI Bees Big Dog Solar See all case studies Real estate Travel agency Information technology See all industries Contact managers Lead managers Designers See all roles Resources About us Jobs Newsroom Partner Status Contact support Onboarding Knowledge base Blog Learn CRM Hub Developers Downloadable Contact sales Pricing All categories Marketplace apps Blog Knowledge Base Academy All results : 0 No results found. English Čeština Deutsch Eesti Español Français Magyar Bahasa Indonesia Italiano Japanese (日本語) Korean (한국어) Latviešu valoda Nederlands Norsk Polski Português (BR) Română Русский Suomi Svenska ภาษาไทย Türkçe Українська Chinese (繁體中文) Log in Try it free Plans built to help you close more deals, faster Free 14-day trial"
+    },
+    "zoho-crm": {
+      "slug": "zoho-crm",
+      "pricing_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "bdc32a34716a99b7",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Zoho CRM Pricing and Editions - Free for 3 users Close more. Pay less. Free Onboarding Built-in AI Agents Human Support USD INR EUR GBP JPY SGD AUD AED SAR MXN ZAR NGN KES EGP CAD USD INR EUR GBP JPY SGD AUD AED SAR MXN ZAR NGN KES EGP CAD Billing Annually Monthly Save up to 34 % with yearly plans Products Zoho CRM Bigin Zoho One Zoho CRM Plus Zoho CRM Manage leads, deals, and customer relationships in one place, with automation and AI that help your sales team close faster. Manage leads, deals, and customers in one place. Standard /user/mo FREE TRIAL Standard Features List Features List Small team, getting started Email integration & mass emails Send emails via Gmail, Outlook, Zoho Mail, and other popular email services, directly from Zoho CRM. Built-in calling Make, receive, and log sales calls directly inside Zoho CRM. Multiple sales pipelines Track multiple sales operations with different stages without any clutter. Calendar integration Schedule and book meetings from within Zoho CRM. Data capture via forms Generate leads from anywhere with built-in forms. Sales forecasting Set your team for long-term success with achievable goals and keep track of business performance. Data en"
+    },
+    "freshsales": {
+      "slug": "freshsales",
+      "pricing_url": "https://www.freshworks.com/crm/pricing/",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "7d141b02ca320dde",
+      "detected_usd_prices": [
+        9.0,
+        19.0,
+        49.0,
+        39.0,
+        19.0,
+        49.0,
+        59.0,
+        19.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Freshsales Pricing & Plans | Freshsales Skip to main content Products AI Platform Resources Pricing Start for free Get a demo Products AI Platform Resources Demo Pricing Try it free IT service Customer service CRM Plans for Freshsales Save 20% Annually Monthly $9 /user/mo, billed annually For startups and SMBs Growth Built for teams that want: Kanban view Contact lifecycle stages Chat, Email, and phone Email templates Custom fields Basic workflows Available add-ons Branded documents $19 /user/mo Freddy AI Agent $49 /100 sessions Try it Free $39 /user/mo, billed annually For growing and mid-sized businesses Pro Everything in Growth, plus: Contact scoring Deal insights Custom sales activities Custom fields Territory management Sales sequences Available add-ons Branded documents $19 /user/mo Freddy AI Agent $49 /100 sessions Try it Free $59 /user/mo, billed annually For mid to large-sized businesses Enterprise Everything in Pro, plus: Forecasting insights Field-level permissions Custom modules Sandbox Audit logs Available add-ons Branded documents $19 /user/mo Freddy AI Agent $49 /100 sessions Try it Free Trusted by 74,000+ Businesses Worldwide Frequently Asked Questions How does the "
+    },
+    "close-crm": {
+      "slug": "close-crm",
+      "pricing_url": "https://www.close.com/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "e6959f0f8d4b4fbc",
+      "detected_usd_prices": [
+        19.0,
+        9.0,
+        19.0,
+        120.0,
+        49.0,
+        35.0,
+        49.0,
+        168.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Close CRM Pricing & Plans | Scale your Sales Skip to content Scale with agents + AI: 2027 roadmap preview webinar. Register now → Product The CRM Built for Action Communication Email, calls, and SMS — one inbox AI Agents Beta Autonomous teammates who work for you Pipeline See every deal, every stage Workflows Workflows that automate and unlock your team Reporting Pipeline, activity, forecasting Forms Capture leads straight into Close Integrations ChatGPT, Claude, WhatsApp, and 100+ more ChatGPT + Claude Use Close via MCP or API Services Put AI to Work Why Close Pricing Resources Learn, explore, get help Blog Sales playbooks and AI deep-dives Customer Stories How teams close more with Close Partners Build with us, earn with us Events Webinars and live sessions Guides & Templates Templates, scripts, and guides Close vs. Other CRMs Side-by-side comparisons Product Updates What's new in Close Help Center Docs, FAQs, and how-tos Demo Log in Try for free Try for free Product Communication Email, calls, and SMS — one inbox AI Agents Beta Autonomous teammates who work for you Pipeline See every deal, every stage Workflows Workflows that automate and unlock your team Reporting Pipeline, act"
+    },
+    "attio": {
+      "slug": "attio",
+      "pricing_url": "https://attio.com/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "5d631c724924a468",
+      "detected_usd_prices": [
+        50.0,
+        44.0,
+        35.0,
+        125.0,
+        99.0,
+        79.0,
+        1.0,
+        189.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plans & Pricing | Attio The new architecture for agentic revenue is here Platform Context Universal Context The AI context layer Data Model Sync and structure your data Enrichment Auto-enrich every record Call Intelligence Record and analyze meetings Reporting & Forecasts Insights in real time Orchestration Ask Attio Analyze and create with AI Workflows Orchestrate any revenue motion Custom Agents Agents ready for any task Web Agent Research the web on autopilot Sequences Personalized outreach at scale Ecosystem Apps Discover the tools you need MCP Connect everywhere you work Developer Platform Extend and integrate with Attio Attio for Slack ChatGPT Claude Get started Attio 101 Startup program Talk to sales Hire an expert Resources Support Help Center Learn about Attio's features Academy Essential Attio, explained Developer Docs Start building on Attio Attio Community Connect with other Attio users Partners Technology partners Expert partners Creator partners Company Changelog Announcements Engineering blog Careers Developers Customers Pricing Sign in Start for free Open Attio Revenue around the clock. Start for free with plans for every stage of growth, whether startup or enterpri"
+    },
+    "folk-crm": {
+      "slug": "folk-crm",
+      "pricing_url": "https://www.folk.app/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "d06a3a4c865ae825",
+      "detected_usd_prices": [
+        24.0,
+        48.0,
+        80.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "folk CRM Pricing: Standard, Premium and Enterprise plans Copy wordmark Copy logo Products Features Chrome extension Enrichment Messages & Sequences Pipeline management Phone call recording New AI Sales Assistants Ecosystem Integrations Mobile New Desktop app folk MCP folk API CRM for CRM for LinkedIn CRM for Gmail CRM for Outlook CRM for WhatsApp Solutions For teams For sales teams For agencies For startups For partnership teams Workflows CRM for Agents CRM for Social Selling CRM for Sales AI CRM for Field Sales Resources Resources folk tutorials Blog Become an affiliate Changelog Help center Pricing Login Get a demo Pricing Every plan starts with a 14-day free trial. No credit card needed. Pay yearly −20% ​ $ € Standard $24 per user/mo Billed yearly Billed monthly Pipeline management Email campaigns Contact enrichment AI Assistants AI fields LinkedIn extension Email, calendar & WhatsApp sync Phone call recording Try for free Premium $48 per user/mo Billed yearly Billed monthly All in Standard, plus: Custom objects & Deals Email sequences Workspace roles Dashboards API access & 5,000+ integrations More credits for enrichments, messages, AI fields... Full history of interactions Try"
+    },
+    "copper-crm": {
+      "slug": "copper-crm",
+      "pricing_url": "https://www.copper.com/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "60202ff5ab30b6cb",
+      "detected_usd_prices": [
+        29.0,
+        69.0,
+        134.0,
+        23.0,
+        29.0,
+        59.0,
+        69.0,
+        99.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing | Copper CRM Product Features Organize contacts Keep all your relationships in one place Track deals Set up the pipelines that work for you Manage projects Build workflows that keep everything moving Elevate emails Build, personalize, scale and automate Automate tasks Create recurring tasks and notifications Get reports See how your business is doing with custom reports Integrate apps Connect to your favorite apps and tools Mobile app Stay connected wherever you go Google Workspace CRM Manage contacts, deals, and more, in one place Integrations Integrate Copper with your favorite apps in one click ⚡ Neal Hansch CEO and Managing Partner at Silicon Foundry Chrome extension Manage contacts, deals, emails, and more in one place ✨ Neal Hansch CEO and Managing Partner at Silicon Foundry Mobile app Log calls and SMS automatically so accounts are always up to date. Neal Hansch CEO and Managing Partner at Silicon Foundry Industries Copper for Agencies Power your lead gen and project delivery Consulting Grow client relationships and simplify work Commercial Production Turn your producers into strategic partners Media & Creators Manage sponsors, partners, and campaigns easily Corporat"
+    },
+    "apollo-io": {
+      "slug": "apollo-io",
+      "pricing_url": "https://www.apollo.io/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "61f0d3fdd6ce175e",
+      "detected_usd_prices": [
+        1.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Apollo.io Pricing Plans | Sales Intelligence Platform Pricing Products GTM Layers Data Unify data into one clear picture Intelligence Run agents that work in the background Execution Take your next best action from anywhere Products Apollo Data Access 240M contacts & 30M companies Workspace Manage all your GTM work as one system Apollo Anywhere Connect Apollo to the tools you already use Builder Studio Build custom AI GTM systems Features Apollo MCP API Integrations Waterfall Enrichment Deliverability Chrome Extension AI Assistant Apollo Profile Parallel Dialer Get a front row seat, from anywhere. Solutions By role RevOps Sales Leaders Sales Reps Marketers Builders Developers By company size Small Business Mid-market & Enterprise By use case Outbound Inbound Enrichment Sales Engagement Get a front row seat, from anywhere. Resources Learn Academy Events Magazine Books & Guides Templates Webinars Videos Knowledge Base Onboarding Connect Join the Community Customer Stories Reviews Apollo for Startups Partner Affiliate Partners Solutions Partners Technology Partners Data Reseller Partners Find a Certified Partner Careers See Open Positions Our Story Life at Apollo Teams Tech Blog Newsr"
+    },
+    "gong-io": {
+      "slug": "gong-io",
+      "pricing_url": "https://www.gong.io/pricing/",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "9d5b9ada87d030b2",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Gong Revenue AI Pricing Get the scoop on Gong pricing Gong’s pricing model depends on a few factors specific to your team. Licenses are priced per user There is a platform fee based on the number of users supported You can integrate your existing tech stack for free. We’d love to prepare a customized proposal for you! Simply fill out the form to get started. Step 1 How big is your team? 1 - 50 51 - 1,000 1,001 - 9,999 10,000+ Continue How big is your team? Loading form... 3x Leader 4.8 Gartner 4.8 G2 9.2 TrustRadius Copyright 2026 Gong.io Ltd. All rights reserved. Various trademarks held by their respective owners. For Patent and Trademark Legal Notices, please click here . English Privacy Policy Terms and Conditions Service Status"
+    },
+    "calendly": {
+      "slug": "calendly",
+      "pricing_url": "https://calendly.com/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "97aa1a4f263483cb",
+      "detected_usd_prices": [
+        10.0,
+        16.0
+      ],
+      "detected_min_seats": 50,
+      "normalized_excerpt": "Pricing | Calendly Product Solutions Resources Pricing Talk to sales Log In Get started Get started for free My Account Product Products Scheduling Simplified booking Callie Beta AI assistant Notetaker Meeting recaps and action items Contacts Relationship management tools Payments Flexible ways to get paid Platform Integrations Security Mobile app Browser extension Admin controls Solutions By business size Individuals Small business Large companies By team Sales Marketing Customer success Recruiting By industry Education Technology Financial Services Professional Services Resources Get started Learning hub Developer docs Product tour Discover Blog Guides & webinars About us What's new Customer stories Newsroom Support Help center Community Contact us Pricing Talk to sales My Account Log In Get started for free Get started for free Talk to sales Add Notetaker and Callie to Standard or Teams plans Get meeting recaps and action items, plus an AI assistant to help with the work around meetings. Billed yearly Billed monthly Billed yearly Save up to 20% Free Always free Get started Includes: Scheduling One event type One calendar connection One-on-one scheduling Customizable booking page"
+    },
+    "cal-com": {
+      "slug": "cal-com",
+      "pricing_url": "https://cal.com/pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "57cd26aa62c8a14f",
+      "detected_usd_prices": [
+        12.0,
+        28.0,
+        12.0,
+        28.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing | Cal.com Products Use cases AI Features Resources Enterprise Pricing Talk to sales How big is your team? Just me 1-20 21-200 201-1000 1001-2000 2001+ I need help Pick a size to see the team's available times. Open App Sign in Get started Pricing Choose your Cal.com subscription Start scheduling for free, with no usage limits. For collaborative features, choose one of our premium plans that fits your company size. Talk to sales See feature breakdown Individuals Free Everything you could need for scheduling as an individual. Use for free *Free forever Free features: 1 user Unlimited links & calendars Email & SMS notifications Integrate with 100+ apps Mobile App Browser Extension Accept Stripe & PayPal payments Two-way Salesforce & HubSpot sync 1-click import Calendly events Teams Yearly $12 per user/mo Save 25% For small teams & startups with combined scheduling needs. Try for free *14 day free trial Free plan features, plus: 1 team, shared availability Round-robin scheduling Managed & collective links Recurring events Customizable email & SMS notifications Remove Cal.com branding Routing forms Booking analytics Custom APIs Organizations Yearly $28 per user/mo Save 25% For l"
+    },
+    "docusign": {
+      "slug": "docusign",
+      "pricing_url": "https://www.docusign.com/products-and-pricing",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "8883398a8af62b69",
+      "detected_usd_prices": [
+        11.0,
+        132.0,
+        30.0,
+        360.0,
+        45.0,
+        540.0,
+        11.0,
+        30.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Docusign Pricing | eSignature Plans for Personal & Business esignature real-estate developer iam Agreements made effortless eSignature Plans eSignature essentials IAM + eSignature plans Unlimited envelopes + AI eSignature Plans eSignature essentials You’re saving up to 33% Subscription type Annual | Billed monthly You’re saving up to 33% Personal For individuals and sole proprietors with basic e-signature needs. $ 11 /mo Annual | Billed monthly Buy Now This is an annual commitment of $132. * Additional tax may apply Core benefits include: Send 5 envelopes per month Securely store and access all your agreements in one place Speed up agreement completion with AI-assisted summary Save hours of manual setup with reusable templates Stay in the tools you already use with 1000+ integrations See All Features MOST POPULAR Standard For small to medium teams that need to send, sign and collaborate. $ 30 /user/mo Annual | Billed monthly Buy Now This is an annual commitment of $360. * Additional tax may apply All Personal benefits, plus: Send a total of 100 envelopes per user per year Standardize agreements by sharing templates with your team Increase collaboration with real-time commenting Use"
+    },
+    "pandadoc": {
+      "slug": "pandadoc",
+      "pricing_url": "https://www.pandadoc.com/pricing/",
+      "checked_at": "2026-11-27T07:38:57Z",
+      "status": "HTTP_429_GUARDED",
+      "normalized_sha256": "2df25c9493521a1e",
+      "detected_usd_prices": [
+        49.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": ""
     }
   }
 }
