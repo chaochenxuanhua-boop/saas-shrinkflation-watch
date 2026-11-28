@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-27T07:39:00Z",
+  "updated_at": "2026-11-28T07:31:46Z",
   "tracked_count": 100,
-  "live_probed_count": 15,
+  "live_probed_count": 27,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -230,6 +230,183 @@
       ],
       "detected_min_seats": 1,
       "normalized_excerpt": ""
+    },
+    "lemlist": {
+      "slug": "lemlist",
+      "pricing_url": "https://www.lemlist.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "6ed62789814773fc",
+      "detected_usd_prices": [
+        69.0,
+        55.0,
+        69.0,
+        55.0,
+        109.0,
+        87.0,
+        20.0,
+        16.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "lemlist pricing︱The all-in-one platform for precise outbound at any scale Webinar December 9th | 5 PM CET, 8 AM PST Creating a signal-led multichannel pipeline with Claude Register Platform Use cases Customers Resources Pricing EN Log in Get a demo Start free trial Lead sourcing & data Multichannel engagement Reporting & optimization Lead database Build lead lists from 650M+ contacts Buying intent signals Spot good reasons to reach out now Email finder & verifier Find & verify your prospects’ emails Phone finder Get direct numbers from 25+ sources AI enrichment Fill in prospect details with AI Multichannel sequences Bring 5 channels into one sequence Calling Call prospects without leaving lemlist LinkedIn prospecting Automate invites, messages, voice notes SMS follow-ups Engage warm leads with timely texts WhatsApp prospecting Reach leads where they’re most active Campaign reporting See which campaigns bring in replies Team performance Understand how teams drive pipeline Deliverability analytics Set up mailboxes & avoid spam Call intelligence Turn sales meetings into next steps Use lemlist from AI (Claude, Grok, ChatGPT) HubSpot Salesforce Attio Pipedrive See all integrations Or le"
+    },
+    "instantly-ai": {
+      "slug": "instantly-ai",
+      "pricing_url": "https://instantly.ai/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f779e0e01e4267c0",
+      "detected_usd_prices": [
+        1.0,
+        1.0,
+        94.0,
+        47.0,
+        47.0,
+        194.0,
+        358.0,
+        197.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing - Plans for Outreach, Leads, and CRM | Instantly Get the same outreach system behind Instantly’s own growth, set up your business Learn more Learn more AI Agents AI Agents Your always-on revenue team Specialized Al agents that help you find leads, run outreach, handle replies and more. View all AI Agents Core Agents Pulse Frontier AI for Sales Build Create custom landing pages that drive revenue Website Chat Agent Turn Website Visitors into conversations Inbound Agent Turn More Inbound Leads Into Clients Slack Agent Your Instantly teammate Al Reply Agent Handle and qualify replies at scale Lead Finder Agent Discover high-intent prospects Deliverability Agent Keep your emails in the inbox Al Partnership Agent Find and manage partnership opportunities Al Investment Agent Research and analyze opportunities Al Recruiting Agent Source and screen top talent Al User Research Agent Turn customer insights into action Instantly AI Your Instantly AI assistant Al SDR Autonomous AI sales development rep Al BDR Finds and researches net-new accounts Build your Al-powered growth engine Combine multiple agents to find leads, run outreach, handle replies and more. Products Products Your unfa"
+    },
+    "clay-com": {
+      "slug": "clay-com",
+      "pricing_url": "https://www.clay.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "5ff3106ef2c0923c",
+      "detected_usd_prices": [
+        115.0,
+        167.0,
+        54.0,
+        60.0,
+        54.0,
+        135.0,
+        180.0,
+        261.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Compare plans, features & costs | Clay.com Copy logo to clipboard (png) Copied! Copy logo to clipboard (png) Copied! Download brand assets Downloaded! Back Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing ⌘ K Log in Get a demo Start free trial Product Product Solutions Solutions Resources Resources Company Company Pricing Pricing Log in Start free trial Go back Data infrastructure Audiences Centralize your first and third party data sources in Clay Data marketplace Buy data from 200+ providers in one place Signals and intent Track job changes promotions or other signals Waterfall enrichment Combine multiple data providers for the best coverage Agents Clay's global agent Research target companies and people with AI Account agents Research target companies and people with AI Claygents Research target companies and people with AI Inbound SDR agent Use Clay's native sequencer or automate messaging Orchestration Workflows Link long form description will go in this slot here. CLI/API Build in Clay directly via a coding agent with API and CLI Functions Link long form description will go in this slot here. Activation Ads Sync targeted ad audiences to "
+    },
+    "loom": {
+      "slug": "loom",
+      "pricing_url": "https://www.loom.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "13aa699e26e61b05",
+      "detected_usd_prices": [
+        18.0,
+        24.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Loom Pricing | Start Recording For Free | Loom Skip to content Toggle menu close Choose the plan that fits your needs. Team size: users Bill me: Monthly Annually SAVE UP TO 17% Starter Get started with video communication $0 Sign up Key Features 25 videos 5 minute screen recordings Unlimited meeting length NEW Transcriptions in 50+ languages Comments and emoji reactions See all features Workspace Members & Videos Up to 50 Members Up to 25 videos/person 5 min per video recording length Unlimited screenshots Team Workspace Personal Library Shared Library Team Library Video Recording Video quality up to 720p Screen & cam bubble recording System audio Recording Canvas Camera frames Virtual backgrounds Background noise suppression Speaker notes Video Editing GIF thumbnails Content Management Video archiving Folders 1 all-company space Video Analytics Viewer insights Video Interaction Emoji reactions Video comments Video transcriptions Closed captions Watch later Security & Privacy Video privacy controls Integrations Slack Jira, Jira Service Desk, and Confluence GitHub Gmail Upwork FigJam (embed) Notion (embed) Intercom, Zendesk, Dropbox, GitLab, and more (embed) Business Move work forwa"
+    },
+    "savvycal": {
+      "slug": "savvycal",
+      "pricing_url": "https://savvycal.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f4c366401a01e377",
+      "detected_usd_prices": [
+        10.0,
+        10.0,
+        10.0,
+        120.0,
+        12.0,
+        17.0,
+        200.0,
+        20.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing: Plans from $10 per User per Month · SavvyCal Features Pricing What’s New Log in Sign up Plans from $10 per user per month. Kick the tires for free and only upgrade when you’re ready to share your links. Monthly Annual 2 months free Basic Everything you need to share a link and get booked. $ 10 per user /mo billed annually $ 120 per user billed annually, or $ 12 per user billed monthly. Try SavvyCal risk-free 30-day money-back guarantee Included out of the box Unlimited scheduling links and polls A link for every kind of meeting, and polls for group times Unlimited calendars Google, Microsoft, iCloud, and Fastmail, all checked for conflicts Team scheduling Round robin and shared-availability links Optimized availability Cluster meetings together and defend your focus time Premium Recommended for businesses Your brand, not ours. Clients book you on your own domain and hear from you, not SavvyCal. $ 17 per user /mo billed annually $ 200 per user billed annually, or $ 20 per user billed monthly. Try SavvyCal risk-free 30-day money-back guarantee Everything in Basic, plus Booking pages on your own domain booking.yourcompany.com/you instead of savvycal.com/you Remove SavvyCal br"
+    },
+    "mailchimp": {
+      "slug": "mailchimp",
+      "pricing_url": "https://mailchimp.com/pricing/marketing/",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "aafbc29f8513fcfa",
+      "detected_usd_prices": [
+        20.0,
+        350.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Mailchimp Pricing Plans | Get Started Today | Mailchimp Skip to main content Industries and Solutions Industries and Solutions See what’s new Industry Restaurants Entertainment + Leisure Non-profit Ecommerce Small Business Professional Services Mid Market Solutions Email marketing SMS marketing WhatsApp marketing New! Mobile messaging tools AI marketing tools Marketing automations Content creation tools Social media marketing Reporting and analytics Lead generation platform Templates All audience tools See all features and solutions Help Center Case Studies Events Professional Services Hire an Expert Personalized onboarding Customer success Integrations Integrations See 300+ Integrations Most Popular Most Popular Shopify WooCommerce Canva Zapier Square Wix Squarespace Stripe Salesforce LinkedIn Wordpress Facebook Your Tech Stack E-commerce Analytics Booking & Scheduling Loyalty Subscription management Customer service Forms & Surveys Developer tools Content For Developers Getting started Developer guides API docs Webhooks Resources Resources See all resources Learn with Mailchimp E-commerce Digital content Marketing automations Audience management Websites Email marketing Social me"
+    },
+    "klaviyo": {
+      "slug": "klaviyo",
+      "pricing_url": "https://www.klaviyo.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f67ceee8a7c8f408",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Klaviyo Pricing | Start Free with Email & SMS Skip to main content Products The Autonomous B2C CRM Composer (AI Marketing Agent) Customer Agent Explore the full platform Marketing Composer (Marketing Agent) Email SMS RCS for Business WhatsApp Social Mobile app Customer Hub Featured Reviews Campaigns Flows Segmentation Forms Service Customer Agent Helpdesk FEATURED Agent builder APIs & connectors Auto-training Guardrails Data & personalization Klaviyo Data Platform Advanced Data Platform Personalization FEATURED Unified profile management Multi-account management Predictive insights Organizations Apps & Integrations Explore apps Integrate with 400+ apps to seamlessly connect all of your data to Klaviyo. View top apps and integrations Popular integrations Integration benefits Our apps make it simple to integrate your entire tech stack. Browse by category Advertising Shipping Point of sale Loyalty Subscription Developers Create apps and integrations to grow your business using Klaviyo's APIs. Getting started Developer guides API docs Developer docs Build an integration Featured Featured integration Muse Ask Muse about your campaigns, flows, and revenue, then have it draft and schedule"
+    },
+    "activecampaign": {
+      "slug": "activecampaign",
+      "pricing_url": "https://www.activecampaign.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "0903c6f9bb401d61",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Platform Pricing & Features | ActiveCampaign Skip to content Platform Platform Platform Platform See everything ActiveCampaign has to offer Active Intelligence New Autonomous AI features for better and faster work Marketing Automation Automate and optimize customer journeys Email Marketing Email marketing with 8x faster campaign creation What's New The latest features from ActiveCampaign Channels & Apps Channels & Apps Channels & Apps Channels & Apps Explore channels, add-ons, and integrations CRM A CRM built for nimble teams WhatsApp Messaging A unified chat inbox with powerful automation Transactional Email Automate receipts, password resets, and more SMS Marketing SMS that works with your marketing automation Connect Integrations Integrate and connect over 1,000 apps Connect AI Tools Connect your apps, ChatGPT and Claude Become an ActiveCampaign Partner Earn revenue as a partner Franchise & Multi-Location Consistent experiences at scale Switch to ActiveCampaign Pricing Demo English EN Português Français Italiano Deutsch Español Search Free trial Log in Platform Platform Channels & Apps Channels & Apps Switch to ActiveCampaign Pricing Demo English EN Português Français Italiano D"
+    },
+    "kit-convertkit": {
+      "slug": "kit-convertkit",
+      "pricing_url": "https://kit.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_403_GUARDED",
+      "normalized_sha256": "b7f32269700bbadf",
+      "detected_usd_prices": [
+        79.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": ""
+    },
+    "beehiiv": {
+      "slug": "beehiiv",
+      "pricing_url": "https://www.beehiiv.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "9d7a6c5da487bcb7",
+      "detected_usd_prices": [
+        49.0,
+        39.0,
+        95.0,
+        39.0,
+        0.3
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing - beehiiv — The newsletter platform built for growth Sign up Product Newsletters Own your subscriber list Podcasts Turn listeners into subscribers Digital Products Sell guides, courses, and more Community Bring your audience together Publish Editor Customization beehiiv AI Automations Polls Grow Recommendations Subscribe Forms Pop-ups Referral Program Magic Links Earn Ad Network Podcast Ads Paid Subscriptions Recommendations Digital Products Direct Sponsorships Analyze Analytics A/B Testing Segmentation Surveys Verified Clicks Connect API Integrations Send API MCP Solutions For publishers Creators & Publishers Publisher of a newsletter, podcast, or digital product Newsletter Business Established audiences (75k+ subscribers) Media Companies Editorial brands and newsrooms with a content portfolio Marketing Teams Marketers nurturing an audience to drive pipeline or revenue For advertisers & partners Advertise with us Promote your brand to our audience Become an affiliate partner Earn up to 60% commission on every sale Become a creator partner Explore sponsorships and collaborations Featured stories TIME TIME’s Shift From ESP Headaches to Newsletter-First Workflow Morning Brew "
+    },
+    "brevo": {
+      "slug": "brevo",
+      "pricing_url": "https://www.brevo.com/pricing/",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "e6553cee3bebf732",
+      "detected_usd_prices": [
+        9.0,
+        97.0,
+        18.0,
+        194.0,
+        499.0,
+        5389.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing Plans | Brevo 🔥 Black Friday 30% off annual plans with the code BREVOFRIDAY2026 Offer Ends 02 Days 15 Hours 28 Minutes 14 Seconds Get the discount! Platform Capabilities Capabilities Campaigns & automation Boost conversions with automated multichannel customer journeys. Transactional messaging Send real-time email, SMS, & WhatsApp messages triggered via SMTP relay and API. Sales management Accelerate revenue with custom pipelines, sales automation, chat & more. Brevo Data Platform Unify and activate customer data for smarter marketing and faster time-to-value. Customer loyalty Turn customers into loyal fans with a fully integrated rewards program. Integrations Connect Brevo with 150+ digital tools like Shopify, WordPress, Stripe, Zapier and more. Channels Channels Email SMS WhatsApp Web & mobile push Live chat Chatbot Wallet Phone Solutions Entrepreneurs & small business Entrepreneurs & small business Run campaigns, automate marketing and manage contacts easily. Mid-market & enterprise Mid-market & enterprise Get custom solutions, tailored onboarding, full data control and enterprise-grade security. Ecommerce & retail Ecommerce & retail Recover abandoned carts, personalize "
+    },
+    "mailerlite": {
+      "slug": "mailerlite",
+      "pricing_url": "https://www.mailerlite.com/pricing",
+      "checked_at": "2026-11-28T07:31:43Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "3050f393480284a1",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Simple, Transparent Pricing - MailerLite Platform Send emails Email marketing Grow your audience and build stronger relationships. Automation Send perfectly-timed and targeted emails automatically. Newsletter editors Design emails yourself with an ai-powered drag & drop editor. Email notifications Send timely emails triggered by activity on your website or app. Build & Convert Landing pages Create pages to collect leads, sell products and more. Create a blog Drive traffic and engage visitors with an easy-to-build blog. Signup forms Invite people from across the web to become subscribers. iPad Subscribe App Collect subscribers at your event or store - even offline! Email verifier Clean and optimize email lists to improve deliverability. Grow revenue Appointment booking New All you need to schedule free and paid 1:1 or group calls. Digital products Sell e-books, downloads and more to grow your income. E-commerce Integrate your e-store with email marketing to boost sales. Paid newsletter subscriptions Easily set up recurring payments to offer paid subscriptions. HeyLite intelligence Email marketing that's always a step ahead, so you don't have to be. AI writing assistant AI landing pa"
     }
   }
 }
