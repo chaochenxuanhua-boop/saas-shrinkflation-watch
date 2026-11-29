@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-28T07:31:46Z",
+  "updated_at": "2026-11-29T07:31:13Z",
   "tracked_count": 100,
-  "live_probed_count": 27,
+  "live_probed_count": 39,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -407,6 +407,194 @@
       "detected_usd_prices": [],
       "detected_min_seats": 1,
       "normalized_excerpt": "Simple, Transparent Pricing - MailerLite Platform Send emails Email marketing Grow your audience and build stronger relationships. Automation Send perfectly-timed and targeted emails automatically. Newsletter editors Design emails yourself with an ai-powered drag & drop editor. Email notifications Send timely emails triggered by activity on your website or app. Build & Convert Landing pages Create pages to collect leads, sell products and more. Create a blog Drive traffic and engage visitors with an easy-to-build blog. Signup forms Invite people from across the web to become subscribers. iPad Subscribe App Collect subscribers at your event or store - even offline! Email verifier Clean and optimize email lists to improve deliverability. Grow revenue Appointment booking New All you need to schedule free and paid 1:1 or group calls. Digital products Sell e-books, downloads and more to grow your income. E-commerce Integrate your e-store with email marketing to boost sales. Paid newsletter subscriptions Easily set up recurring payments to offer paid subscriptions. HeyLite intelligence Email marketing that's always a step ahead, so you don't have to be. AI writing assistant AI landing pa"
+    },
+    "customer-io": {
+      "slug": "customer-io",
+      "pricing_url": "https://customer.io/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "6144995b51b29b2e",
+      "detected_usd_prices": [
+        100.0,
+        1.0,
+        100.0,
+        1.0,
+        0.12,
+        0.12,
+        0.12,
+        10.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing + Plans | Customer.io Platform Solutions Resources Pricing Sign in Get started Get started Book a demo Book a demo Straightforward pricing that grows with you Essentials starts at $ 100 per month / billed monthly for profiles For teams getting started with data-driven messaging Get started Get started Features you'll love : 5k profiles (people + objects) AI Agent with core execution skills 1 million emails per month 2 object types Visual workflow builder Email and community support Basic data integrations Premium starts at $ 1,000 per month / billed yearly For teams scaling across channels with custom workflows Book a demo Book a demo Everything in Essentials, plus : Custom profile volume & pricing Custom email volume & pricing 10 object types Elevated Agent limits + custom skills Daily Routines (scheduled tasks) Premium chat & email support 90-day onboarding support HIPAA Compliance* Premium data integrations Enterprise Let's talk For organizations that need dedicated infrastructure and support Talk to sales Talk to sales Everything in Premium, plus : Our best pricing on profile & email volume Custom Agent limits + execution skills Priority technical support Migration supp"
+    },
+    "loops-so": {
+      "slug": "loops-so",
+      "pricing_url": "https://loops.so/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "22bd66f40c9e4ca1",
+      "detected_usd_prices": [
+        49.0,
+        49.0,
+        49.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing: Free Plan and Contact-Based Plans | Loops Skip to content Product Guides Customers Pricing Docs Log in Start for free Product Guides Customers Pricing Docs Log in Start for free Pricing One price for marketing, product, and transactional email. No seat fees, no per-send charges, and every feature on every plan. Free $0 · Growth $49 /mo · Enterprise Custom Free $0 Up to 10 emails per second Subscribed contacts : Up to 1,000 contacts* Marketing sends : 4,000 sends per 30 days* Transactional sends : Transactional sends included* Branding : Powered by Loops footer Start for free Growth $49 /mo Up to 1,000 emails per second Subscribed contacts : Up to 5,000 contacts† 5,000 to 1.5 million subscribed contacts Marketing sends : Unlimited marketing sends Transactional sends : Unlimited transactional sends Branding : No Loops branding Start for free Enterprise Custom Priority support and migration help Subscribed contacts : 1.5 million+ contacts Marketing sends : Custom marketing volume Transactional sends : Custom transactional volume Branding : No Loops branding Contact us * Free stores unlimited contacts and includes 4,000 total marketing and transactional sends per rolling 30 da"
+    },
+    "resend": {
+      "slug": "resend",
+      "pricing_url": "https://resend.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f44d42e244c48373",
+      "detected_usd_prices": [
+        20.0,
+        30.0,
+        150.0,
+        1.0,
+        1.0,
+        1.0,
+        20.0,
+        0.9
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing · Resend Open main menu Features Company Enterprise Help Docs AI Pricing Log in Get started Pricing Start for free and scale as you grow. Are you an AI agent? See pricing Add-ons Domains - $20 / mo Your plan already comes with domains, but if you send from a separate one for each customer or brand, that number runs out quickly. This adds 100 more on top of it. Available on Pro and Scale, and you can add or remove it yourself whenever you need to. On Enterprise, your domain limit is set in your contract. Add domains Dedicated IPs - $30 / mo Available to customers exceeding 3,000 emails sent per day on the Scale plan. We take great care to maintain good-standing shared IP's, but for some high-volume senders, you can't leave anything up to chance. We will warmup, monitor, and autoscale it based on your utilization so you can focus on one thing, sending. Request dedicated IP Single Sign-On - $150 / mo Let your team sign in to Resend with your identity provider. Available as an add-on on Scale plans, and included on Enterprise plans. Get started Sending & receiving Free Pro Scale Enterprise Daily limit 100 No limit No limit No limit Inbound emails RESTful API SMTP relay Official"
+    },
+    "postmark": {
+      "slug": "postmark",
+      "pricing_url": "https://postmarkapp.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "8d135b45a0bddc19",
+      "detected_usd_prices": [
+        15.0,
+        1.8,
+        16.5,
+        1.3,
+        18.0,
+        1.2,
+        15.0,
+        16.5
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "🤖 Teach your AI coding agent how to send email with Postmark Skills Learn more x Postmark Pricing and Free Trial Postmark Log In Why Postmark? Product Features Email API SMTP Service Message Streams Transactional Email Email Delivery Email Templates Inbound Email Analytics & Retention Integrations Bulk API New Postmark For Agencies Enterprise Startups Bootstrapped Startups Side Projects Postmark vs. SendGrid Mailgun Amazon SES SparkPost Mandrill Resend New Pricing Resources Blog API Documentation Getting Started Email Guides Email Comic Webinars Videos Podcast Labs DMARC Digests Glossary Help Support Center Contact Support Talk to Sales Status Log in Start free trial Why Postmark? Product Features Email API SMTP Service Message Streams Transactional Email Email Delivery Email Templates Inbound Email Analytics & Retention Integrations Bulk API New Postmark For Agencies Enterprise Startups Bootstrapped Startups Side Projects Postmark vs. SendGrid Mailgun Amazon SES SparkPost Mandrill Resend New Pricing Resources Blog API Documentation Getting Started Email Guides Email Comic Webinars Videos Podcast Labs DMARC Digests Glossary Help Support Center Contact Support Talk to Sales Status L"
+    },
+    "sendgrid": {
+      "slug": "sendgrid",
+      "pricing_url": "https://sendgrid.com/en-us/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "fe5db45299982dd5",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "SendGrid Email API and Email Marketing Campaigns | Twilio English English French German Japanese Portuguese Spanish Support Help Center Support Plans Partner Solutions Login Log in to Twilio Console Conversations, Communications and Authentication Or log in to access: Twilio Segment Customer Data Platform Twilio SendGrid Email and Marketing Campaigns Products Twilio Platform Next gen Built for engagement in the agentic era. Twilio connects communication channels, customer context, and AI on one flexible platform. Conversations Conversation Memory New Build a persistent memory of customer interactions Conversation Orchestrator New Keep conversations connected across channels Conversation Intelligence Extract context from real-time conversations Conversation Relay Build advanced voice AI for natural conversations Try the demo Conversations Communications Messaging SMS WhatsApp RCS Voice SIP Trunking Email SMTP Service Phone Numbers Toll-free 10DLC Short Codes Video API Flex Communications Authentication Verify Lookup Authentication Customer Data Connections Warehouses Protocols Unify Engage Audiences Journeys Customer Data See all products See Twilio’s latest innovations and integrat"
+    },
+    "ahrefs": {
+      "slug": "ahrefs",
+      "pricing_url": "https://ahrefs.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "19feb1032d83e910",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plans & Pricing - Ahrefs Skip to content Marketing reports, apps, and automations, handled. Meet Letaido. Get Started Marketing reports, apps, and automations, handled. Meet Letaido. Get Started The only AI marketing platform built on Ahrefs’ proprietary web index. Get Started The only AI marketing platform built on Ahrefs’ proprietary web index. Get Started “ The AI marketing platform we needed didn’t exist. So we built it. ” Tim Soulo, CMO at Ahrefs Get Started “ The AI marketing platform we needed didn’t exist. So we built it. ” Tim Soulo, CMO at Ahrefs Get Started Ahrefs Product Search marketing Site Explorer Study your competitors’ websites. Traffic Explorer Study any website’s traffic sources. Brand Radar Track your brand’s AI visibility in AI search. Prompt Tracking Track the AI prompts that matter most. Keywords Explorer Learn what your customers are searching for. GSC Insights Monitor your rankings in Google Search Console. Website performance Site Audit Audit & optimize your website. Web Analytics Get insights about your website’s traffic. Bot Analytics New See good and bad bots crawling your website. Content marketing Content Explorer Track your web mentions & find link "
+    },
+    "semrush": {
+      "slug": "semrush",
+      "pricing_url": "https://www.semrush.com/pricing/",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "60c2fa622b9bff6f",
+      "detected_usd_prices": [
+        117.0,
+        117.0,
+        139.0,
+        139.0,
+        165.0,
+        165.0,
+        199.0,
+        199.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "SEO & AI Search Plans and Pricing | Semrush Skip to content Your browser or operating system is out of date and Semrush might not be displayed correctly. Please update your browser or operating system. Product Pricing Solutions Resources Enterprise Log In Start for free Get started Semrush One Enterprise Semrush MCP Semrush API Our data Book a demo Discover Keyword Research Competitor Analysis AI Visibility Prompt Research Local SEO Market Analysis Data Products Create and optimize Content Creation Technical Site Health Digital PR Track Rank Tracking Marketing Reports AI Brand Sentiment Backlink Analysis See all features The world's most powerful traffic, visibility, and market dataset. Inside your AI assistants. Connect Semrush MCP to AI Use cases Grow search visibility Get recommended by AI Research your market Connect with local customers Create engaging content Fix technical site issues Grow off-site authority Build client strategies See all use cases By size Enterprise Mid-market Small teams Solopreneurs Freelancers Agencies By role Business Owner Agency Owner SEO Specialist Content Marketer Full-Stack Growth Marketers By industry Professional Services Retail & Ecommerce Agenc"
+    },
+    "buffer": {
+      "slug": "buffer",
+      "pricing_url": "https://buffer.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "16b192b2a16afc08",
+      "detected_usd_prices": [
+        5.0,
+        60.0,
+        10.0,
+        120.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing | Buffer Top navigation Buffer Features Buffer's features Create Build your own library of content ideas Publish Plan and schedule your content across social media platforms Insights New Understand your performance and what to post next Community Easily engage with your community Collaborate Work together seamlessly, from planning to publishing AI Assistant Get help creating, refining, and repurposing content API Connect Buffer to your agents, automation tools, or build something entirely new MCP Draft, schedule, and analyze your posts from Claude, ChatGPT, or your favorite AI tool Integrations Channels Instagram Facebook TikTok LinkedIn X (Twitter) YouTube Threads Pinterest Google Business Profile Bluesky Mastodon Substack Tools Canva ChatGPT Zapier n8n Grok Claude See all app integrations Made for Made for Creators Grow your community with confidence, not complexity Small Business A simpler way to manage your small business’ social media Agencies Run every client’s social with clarity Nonprofits Made for small teams doing big things Higher Education Social media management built for schools and universities Developers Add a social layer for whatever you're building Resour"
+    },
+    "hootsuite": {
+      "slug": "hootsuite",
+      "pricing_url": "https://www.hootsuite.com/plans",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "da255b51914c4241",
+      "detected_usd_prices": [
+        99.0,
+        199.0,
+        399.0,
+        99.0,
+        199.0,
+        399.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Hootsuite Plans, Prices, and Features Skip to content homepage Products HOOTSUITE SOCIAL OS Everything social. One place. Connected by AI. Perch Content creation, planning and publishing Nest Social inbox and customer care Lumen Insights and listening Wisdom Social-first AI Parliament Employee advocacy Vigil Compliance and governance Explore the whole suite Solutions Social Media Management Social media analytics Social media scheduling Social media ROI tracking Employee advocacy Engagement and inbox Reputation management Social listening Brand monitoring Crisis management Review management Market research Audience insights Product research Trend research Competitive analysis Integrations Industries Industries Financial services Government Healthcare Technology Consumer goods Small business Hospitality Education Agencies Nonprofit Business Needs PR and communications Customer experience Social marketing Business intelligence Product and innovation Resources Resources Case studies Social trends report Webinars Blog Free tools Templates Help center Docs Product updates new Academy new SPOTLIGHT New! See what's trending on social media right now with our free trend tracker. Try it now"
+    },
+    "sprout-social": {
+      "slug": "sprout-social",
+      "pricing_url": "https://sproutsocial.com/pricing/",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "435f7e55a4257a17",
+      "detected_usd_prices": [
+        199.0,
+        299.0,
+        399.0,
+        79.0,
+        99.0,
+        28.0,
+        35.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Sprout Social Pricing - How Much Does Sprout Social Cost? Platform Solutions Pricing Resources Log in Schedule a demo Try for free Toggle mobile menu open Try Sprout free for 30 days No credit card required. Annual billing. Plans Standard Perfect for small teams managing a few profiles across social networks $ 199 per seat/mo Start your free trial 5 social profiles Consolidated inbox and collaboration tools Keyword and location monitoring Trellis AI agent Review management Most popular Professional Best for teams handling a lot of profiles with high engagement $ 299 per seat/mo Start your free trial Everything in Standard, plus: Unlimited social profiles Message tagging Extensive competitor, tag and paid insights Enhance Post by AI Assist Advanced Built for the challenges of cross-functional teams and workflows $ 399 per seat/mo Start your free trial Everything in Professional, plus: Enhance Reply by AI Assist Sentiment in the Smart Inbox and Reviews The Sprout API and Helpdesk integrations Team productivity and social customer care reports Message Spike Alerts Enterprise Designed for organizations with large-scale social media operations Custom Schedule a demo Everything in Advanc"
+    },
+    "webflow": {
+      "slug": "webflow",
+      "pricing_url": "https://webflow.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "e68cc127931caa80",
+      "detected_usd_prices": [
+        15.0,
+        25.0,
+        2500.0,
+        2500.0,
+        15.0,
+        25.0,
+        2500.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plans & pricing | Webflow Skip to Main Content Platform → Platform ← Back Build Design Edit content Interactions Collaboration Page building Manage CMS Hosting Localize Security Shared Libraries Convert Analyze Optimize SEO AEO Campaigns new Extend Apps Figma to Webflow Webflow Cloud DevLink MCP Platform Overview Explore the power of the Webflow platform Learn more about Platform Webflow AI Elevate web experiences with the power of AI Learn more about Ai I'm a Marketer Marketer Designer Developer Agency Appearance Light mode Dark mode Auto (OS) Source Solutions → Solutions ← Back Marketing Brand Performance Digital Experience Ops Engineering Engineering leaders Developers Service Providers Agencies Freelancers Global Alliances Enterprise Advanced collaboration workflows and enterprise-grade scalability. Learn more about Enterprise AEO Show up in AI-driven search with the power of Webflow. Learn more about AEO I'm a Marketer Marketer Designer Developer Agency Appearance Light mode Dark mode Auto (OS) Resources → Resources ← Back Get started Templates Made in Webflow Hire a Certified Partner Developers Learn Webflow University Blog Webinars & ebooks The Webflow Way Discover Customer "
+    },
+    "framer": {
+      "slug": "framer",
+      "pricing_url": "https://www.framer.com/pricing",
+      "checked_at": "2026-11-29T07:31:09Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "c11d9a91b94436f6",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Framer: Pricing"
     }
   }
 }
