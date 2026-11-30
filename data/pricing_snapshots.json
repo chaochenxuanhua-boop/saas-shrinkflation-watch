@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-29T07:31:13Z",
+  "updated_at": "2026-11-30T07:54:34Z",
   "tracked_count": 100,
-  "live_probed_count": 39,
+  "live_probed_count": 51,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -595,6 +595,168 @@
       "detected_usd_prices": [],
       "detected_min_seats": 1,
       "normalized_excerpt": "Framer: Pricing"
+    },
+    "unbounce": {
+      "slug": "unbounce",
+      "pricing_url": "https://unbounce.com/pricing/",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "87871fdfb8ba3cec",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Unbounce Pricing and Plans—Start Your Free 14-Day Trial"
+    },
+    "notion": {
+      "slug": "notion",
+      "pricing_url": "https://www.notion.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "9c213f46f1b99c50",
+      "detected_usd_prices": [
+        10.0,
+        20.0,
+        10.0,
+        20.0,
+        8.0,
+        10.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Notion Pricing Plans: Free, Plus, Business, & Enterprise. Product How to Enterprise Resources Notion for Enterprise Small businesses Startups Developers Discover What's New Customer stories Webinars Templates Consultants Blog Learn Academy Product tours Help Center New: Agent can build forms. See what’s new Download the Notion app Pricing Request a demo Download Try Notion Try Notion Request a demo Log in Log in One tool to run your company. Trusted by teams at Select payment mode: Pay monthly Pay yearly Save up to 20% with yearly Price in USD Essentials for staying organized. Free $0 per seat /mo For individuals to organize personal projects and life. Sign up Plus* $10 per seat /mo For small teams and professionals to work together. Get started Includes: Limited storage Trial AI capabilities like generating docs, or autofilling databases Trial of Notion AI Capture, organize, and act on responses right inside Notion. Basic forms Publish a Notion page to the web Basic sites Connect multiple Calendars to manage work and time together. Notion Calendar Organize hundreds or thousands of items in one place, like projects or tasks Databases including subtasks, dependencies, custom propert"
+    },
+    "asana": {
+      "slug": "asana",
+      "pricing_url": "https://asana.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "41d7ea44408df67e",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Asana Pricing | Personal, Starter, Advanced, & Enterprise plans • Asana Products Solutions Learning & support Pricing Choose your preferred language Contact sales Get started Upgrade Contact sales Products Agentic Work Management For cross-functional teams Asana Service Management For service teams Asana Client Management For teams delivering client work Command by Asana For developer teams StackAI by Asana For every critical workflow AI Platform AI Teammates Ready-to-go AI agents for every team AI Studio Powerful no-code automations Asana Dash Your AI Chief of Staff Asana Foundations Admin and security App integrations Developer Latest feature release Company Type Enterprise Small business Nonprofit Agencies Teams Operations Marketing IT Leaders Industries Government Healthcare Retail Financial services Education Manufacturing Media and entertainment Use Ca"
+    },
+    "monday-work": {
+      "slug": "monday-work",
+      "pricing_url": "https://monday.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "0aaf7769c04632d8",
+      "detected_usd_prices": [
+        10.0,
+        9.0,
+        90.0,
+        9.0,
+        90.0,
+        10.0,
+        10.0,
+        90.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "monday.com pricing and plans Skip to main content AI platform Solutions Resources Enterprise Pricing Log in Contact sales Get Started Contact sales AI platform Solutions Resources Enterprise Pricing Contact sales Log in Go to homepage Plans for every team, people and agents included. Start free, no credit card needed. Get Started Choose team size: 10 Seats Yearly SAVE 18% | Monthly Free $ 0 free forever Up to 2 seats Special offer: $10 off /mo Try for free AI features Available from Basic Free includes: Up to 3 boards Boards are the place for organizing all your work and data (e.g. projects, clients, processes). Up to 3 Docs Create docs and collaborate with your team in real time. As your collaboration thrives, turn those words into actions with live updated data using monday.com Real Time Engine! 200+ templates Choose from over 200+ templates for every industry, and customize them to fit your team's needs. 8 column types Build your board the way you want with a variety of column types. iOS and Android apps Stay connected on-the-go and access monday.com from your smart phone. Basic $ 9 seat /mo Total of $90 $9 x 10 seats = $90 1,000 credits = $10 Special monthly discount = -$10 Tot"
+    },
+    "clickup": {
+      "slug": "clickup",
+      "pricing_url": "https://clickup.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "ef957917fb5ab50b",
+      "detected_usd_prices": [
+        9.0,
+        12.0,
+        20.0,
+        17.0,
+        25.0,
+        100.0,
+        1.0,
+        100.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "ClickUp Pricing and Plans Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up 100% Money-back Guarantee The best work solution, for the best price. 100% Money-back Guarantee Save up to 33% with yearly Monthly Yearly Free Forever $ 0 No credit card required Get Started Key features 60 MB Storage Unlimited Tasks & Subtasks Unlimited Free Members Collaborative Docs Kanban Boards Calendar View Sprint Management Time Tracking (Trial) SyncUps Video Calls Two-Factor Authentication 24/7 Support 1 Form and much more... Core $ 9 Regular price $ 12 user / mo · billed yearly Get Started ClickUp Brain² Trial Trial Premium Model Usage 1K credits / user / mo · pooled Everything in Free Forever , plus: Custom Fields & Task Types Unlimited Storage and Spaces Unlimited Forms Unlimited Gantt Charts Unlimited ClickUp Chat 1K Automations / mo $20 value Goals Guest Permissions Email in ClickUp Google Drive, Dropbox & Box Live Chat Support and much more... Business Most Popular $ 17 Regular price $ 25 user / mo · billed yearly Get Started ClickUp Brain² Premium Models Unlimited Standard Models 1.5K credits / user / mo · pooled Everything in Core , plus: Advanced Dashboards We"
+    },
+    "linear": {
+      "slug": "linear",
+      "pricing_url": "https://linear.app/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "a08f344adefdff2f",
+      "detected_usd_prices": [
+        10.0,
+        10.0,
+        16.0,
+        16.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing – Linear Skip to content → Product Resources Customers Pricing Now Contact Docs Open app Log in Sign up Pricing Free $0 Free for everyone Unlimited members 2 teams 250 issues Agent platform Linear Agent Loops Get started Get started Basic $10 per user/mo $10 per user/mo Billed yearly All Free features + 5 teams Unlimited issues Unlimited file uploads Admin roles Get started Get started Business $16 per user/mo $16 per user/mo Billed yearly All Basic features + Unlimited teams Private teams and guests Triage Intelligence Code Intelligence Linear Insights Linear Asks Zendesk and Intercom integrations Get started Get started Contact sales Enterprise Custom Annual billing only All Business features + Invoice/PO billing SAML and SCIM Granular admin controls Enterprise-grade security Advanced org modeling Migration & onboarding support Priority support Account management Contact sales Trusted by more than 50,000 companies Customer stories → Features Free Basic Business Enterprise Free Members Unlimited Unlimited Unlimited Unlimited File upload 10MB Unlimited Unlimited Unlimited Issues 250 issues Unlimited Unlimited Unlimited Teams 2 teams 5 teams Unlimited Unlimited Core Issues, "
+    },
+    "jira": {
+      "slug": "jira",
+      "pricing_url": "https://www.atlassian.com/software/jira/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "9903ec3e70ef7c68",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Jira pricing: Free, Standard, Premium, Enterprise | Atlassian"
+    },
+    "confluence": {
+      "slug": "confluence",
+      "pricing_url": "https://www.atlassian.com/software/confluence/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "534211e8233ab8d2",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Confluence Pricing: Free and Paid Plans | Atlassian"
+    },
+    "trello": {
+      "slug": "trello",
+      "pricing_url": "https://trello.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "35370d705665d758",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Which Trello Plan Is Best for You? Our Pricing Guide Can Help Skip to main content Features Solutions Plans Pricing Resources Explore the features that help your team succeed Inbox Capture every vital detail from emails, Slack, and more directly into your Trello Inbox. Planner Sync your calendar and allocate focused time slots to boost productivity. Automation Automate tasks and workflows with Trello. Power-Ups Power up your teams by linking their favorite tools with Trello plugins. Templates Give your team a blueprint for success with easy-to-use templates from industry leaders and the Trello community. Integrations Find the apps your team is already using or discover new ways to get work done in Trello. MCP server Connect Trello to any AI tool Meet Trello Trello makes it easy for your team to get work done. No matter the project, workflow, or type of team, Trello can help keep things organized. It’s simple – sign-up, create a board, and you’re off! Productivity awaits. Check out Trello Take a page out of these pre-built Trello playbooks designed for all teams Marketing teams Whether launching a new product, campaign, or creating content, Trello helps marketing teams succeed. Prod"
+    },
+    "airtable": {
+      "slug": "airtable",
+      "pricing_url": "https://airtable.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "81156d3e028bd763",
+      "detected_usd_prices": [
+        20.0,
+        45.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Airtable Pricing | Compare Plans, Features & Costs Your browser version is not supported. Try our desktop apps ! Alternatively, use the latest version of Chrome , Firefox , Safari, or Edge instead. Bring your Airtable data into Claude. Try it now Airtable home or view your bases Platform Platform Platform & Products Airtable Platform Unlock the power of a next-gen app-building platform AI App Building NEW Enable teams to build custom business apps—no code needed AI Agents NEW Deploy thousands of agents inside your apps Portals Collaborate seamlessly with guest users outside your organization Scale Build apps on top of massive data sets with 100M records Platform Features Learn about automations, interfaces, and more Back Features Automations Achieve more in less time via automations Databases Use relational databases to connect data from apps, workflows, and tools Interfaces Create custom interfaces from your data Reporting Measure, analyze, and share insights Views Tailor data visualizations to your teams’ needs Governance and Security Centrally manage security, permissions and data protection Airtable AI Embed AI throughout end-to-end workflows What's New See Airtable's latest pr"
+    },
+    "coda": {
+      "slug": "coda",
+      "pricing_url": "https://coda.io/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "66d3fd205c42d29e",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Superhuman Docs | Pricing & Plans"
+    },
+    "smartsheet": {
+      "slug": "smartsheet",
+      "pricing_url": "https://www.smartsheet.com/pricing",
+      "checked_at": "2026-11-30T07:54:30Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "3fd7f86301d6ca94",
+      "detected_usd_prices": [
+        12.0,
+        17.0,
+        16.0,
+        20.0,
+        16.0,
+        24.0,
+        35.0,
+        33.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Smartsheet Pricing | Smartsheet Skip to main content Smartsheet Open navigation Close navigation Product Product Overview Manage projects, automate workflows, and build solutions at scale with Smartsheet. Learn more Features AI Automation Team collaboration Dashboards and reporting Account administration Integrations Digital asset management Resource planning Portfolio management Secure request management Intelligent workflows No code work apps See all features Discover our latest product updates and enhancements Advanced Work Management Scale, connect, and empower your business for the future. Explore our offering Professional services Information about Smartsheet consulting, training, and implementation support. Available services Trust and security A complete summary of Smartsheet security and reliability. Trust Center Watch a demo Start a trial Solutions Featured Projects and Portfolios Explore Operations Management Explore Digital and IT Portfolio Management Explore Client and Partner Delivery Explore By use case Project management IT Portfolio management Business PMO Enterprise PMO Marketing management Creative operations Services delivery By Industry Government Construction "
     }
   }
 }
