@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-11-30T07:54:34Z",
+  "updated_at": "2026-12-01T08:45:13Z",
   "tracked_count": 100,
-  "live_probed_count": 51,
+  "live_probed_count": 63,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -757,6 +757,188 @@
       ],
       "detected_min_seats": 1,
       "normalized_excerpt": "Smartsheet Pricing | Smartsheet Skip to main content Smartsheet Open navigation Close navigation Product Product Overview Manage projects, automate workflows, and build solutions at scale with Smartsheet. Learn more Features AI Automation Team collaboration Dashboards and reporting Account administration Integrations Digital asset management Resource planning Portfolio management Secure request management Intelligent workflows No code work apps See all features Discover our latest product updates and enhancements Advanced Work Management Scale, connect, and empower your business for the future. Explore our offering Professional services Information about Smartsheet consulting, training, and implementation support. Available services Trust and security A complete summary of Smartsheet security and reliability. Trust Center Watch a demo Start a trial Solutions Featured Projects and Portfolios Explore Operations Management Explore Digital and IT Portfolio Management Explore Client and Partner Delivery Explore By use case Project management IT Portfolio management Business PMO Enterprise PMO Marketing management Creative operations Services delivery By Industry Government Construction "
+    },
+    "basecamp": {
+      "slug": "basecamp",
+      "pricing_url": "https://basecamp.com/pricing",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "1a807af4a8934bc7",
+      "detected_usd_prices": [
+        29.0,
+        79.0,
+        99.0,
+        199.0,
+        29.0,
+        79.0,
+        99.0,
+        199.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Basecamp — Pricing Skip to main content We’d like to use cookies to help understand if our ads are working or not. No, thanks Yes, that’s fine Trying is believing. Sign up free, today. Thousands of people are working in Basecamp right now. You’re in good company. Basecamp Personal One project, free forever. Invite up to 3 people. Limited, but plenty for personal use. Get one project free Need more projects? Upgrade to a business package anytime. Basecamp Business Unlimited projects, unlimited people, every feature we offer. Try it all, risk free. Start a 30-day free trial. Unlimited use. Pick a package when your trial ends. Pricing listed below. Business packages & pricing: When your trial is up, you can choose whichever package fits you best, or just move on. Zero obligation, no risk. Freelancer $29 /mo 3 projects 10 GB storage Includes up to 5 users Everything you need to run a handful of concurrent projects with a few people. Multiple tools per project, templates, and time tracking are not included in Freelancer. Pro $79 /mo 8 projects 25 GB storage Includes up to 10 users Everything in Freelancer , plus more projects, 2x the people, 2.5x the storage. Also includes multiple tool"
+    },
+    "miro": {
+      "slug": "miro",
+      "pricing_url": "https://miro.com/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "adbbc9213ddc6a83",
+      "detected_usd_prices": [
+        8.0,
+        20.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing Product Featured Intelligent Canvas™ Flows Prototypes & Wireframes Mermaid Diagrams Engage Platform AI Overview AI Workflows Connectors MCP Server Explore AI Playbooks MCP Server Blueprints Integrations Security Enterprise Guard Developer Platform Download Apps Formats Whiteboard Diagrams Kanban Timelines TalkTrack Tables Docs Slides Use Cases Featured Explore AI Playbooks Explore Templates General Diagramming Workshops Brainstorming Mind Maps Concept Maps Flowcharts Specialized Roadmapping Process Mapping Technical Design & Documentation Prototypes & Wireframes Customer Journey Mapping Research Synthesis Design Workshops Planning & Delivery Goal Planning Org Design Solutions By Business Segment Enterprise Small Businesses Startups By Industry Digital Professional Services Manufacturing Retail Financial Services Life Science & Pharma Education Government By Team Product Management Design & UX Engineering Product Leadership & Ops Operations Marketing IT By Strategic Initiative Product Operating System AI Transformation Ways of Working Transformation Digital Employee Experience Customer Experience & Service Design Cloud & Software Transformation Resources Learning Customer St"
+    },
+    "figma": {
+      "slug": "figma",
+      "pricing_url": "https://www.figma.com/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "557adca364601142",
+      "detected_usd_prices": [
+        16.0,
+        12.0,
+        3.0,
+        55.0,
+        25.0,
+        5.0,
+        90.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plans & Pricing | Figma Skip to main content Products What you can do in figma Design and explore Build and ship products Explore all products Figma Design Design and prototype in one place Figma Make Prompt to code anything you can imagine Figma Weave AI workflows for imagery, video, audio, and more Dev Mode Translate designs into code Figma Motion New Animate your designs Figma Specs Beta Capture intent and share context FigJam Collaborate with a digital whiteboard Figma Slides Co-create presentations Figma Draw Illustrate with advanced vector tools Figma Sites Beta Publish fully responsive websites Figma Buzz Beta Produce on-brand assets at scale Additional product resources AI workflows Release notes Downloads Solutions Use cases Design systems Prototyping UX design Web design Wireframing Online whiteboard Agile Strategic planning Brainstorming Diagramming Product development Web development Design handoff See all solutions Roles Design Engineering Product managers Organizations Enterprise Education Government Community Events Learn best practices at virtual events User groups Join a local Friends of Figma group Customer stories Read about leading product teams Resources Shortc"
+    },
+    "canva-teams": {
+      "slug": "canva-teams",
+      "pricing_url": "https://www.canva.com/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "d78601968b84056d",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Unsupported client – Canva Please update your browser It seems you are using an old or unsupported browser. To continue enjoying Canva, please update to a recent version of one of the following browsers: Chrome Firefox Safari (macOS only) Edge Alternatively click here to get Canva for Android or iOS. Or click here to learn more about Canva."
+    },
+    "slack": {
+      "slug": "slack",
+      "pricing_url": "https://slack.com/pricing",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "14458b8239dad71b",
+      "detected_usd_prices": [
+        8.75,
+        4.38,
+        7.25,
+        18.0,
+        9.0,
+        15.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Slack Pricing Plans: Find the Right Fit for Your Team | Slack Skip to main content Product COLLABORATE Channels Chat and work together Slack Connect Work with external partners Meetings & Video Video chat with your team Canvas Create, edit, and share docs Lists Manage projects in Slack WORK WITH AI Slackbot Meet your new AI teammate Slack Code New Build with people and agents Native AI Save time with built-in AI Agentforce Team up with Salesforce agents CONNECT Apps & Integrations Connect your favorite tools Native CRM Grow customer relationships Salesforce in Slack Put customer data to work Enterprise Search Find answers from anywhere BUILD Agentic Platform All your people, apps, and agents Workflow Builder Automate everyday tasks Trust & Security Keep work private and secure What's new See latest feature releases Slack Marketplace Browse over 2,600 apps Watch demo Download Slack See all features → Solutions BY DEPARTMENT Frontline Engineering IT Customer Service Sales Project Management Marketing Human Resources Security BY INDUSTRY Manufacturing, Auto & Energy Technology Media Small Business Financial Services Retail Public Sector Education Health & Life Sciences BY USE CASE Man"
+    },
+    "zoom-workplace": {
+      "slug": "zoom-workplace",
+      "pricing_url": "https://www.zoom.com/en/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "3f4a787f92ec80cb",
+      "detected_usd_prices": [
+        16.99,
+        14.16,
+        21.99,
+        18.33,
+        10.0,
+        10.0,
+        10.0,
+        200.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Zoom Workplace Pricing - Zoom Skip to Main Content Accessibility Overview Workplace Phone AI Receptionist Webinars & Events ZoomMate My Notes AI Productivity Suite Scheduler Whiteboard Clips Workvivo Rooms Signage Workspace Reservation Visitor Management Revenue Accelerator Bonsai BrightHire Contact Center Virtual Agent Education Healthcare Developer Workplace Plan Cards Basic Meetings 40 minutes per meeting 100 participants per meeting AI features Meeting summaries (for 3 hosted meetings per month) AI queries (20 per month) My Notes AI note-taking (3 uses per month) Team Chat Instant messaging Phone VoIP calling Scheduler 1 personal booking page Whiteboard 3 editable whiteboards Clips 5 two-minute clips AI Productivity Suite Limited AI capabilities AI help me write (Canvas) (3 docs per month) Mail Connect Gmail/Outlook in Zoom Calendar Sync Google/Microsoft calendars Tasks Surface, manage, and complete tasks Hub One place for your Zoom files Pro Best for personal use or small teams. $16.99 /user/mo · billed monthly $14.16 /user/mo · billed annually USD Meetings 30 hours 100 participants per meeting AI features Basic AI queries Agentic search Workflows in Zoom Unlimited meeting sum"
+    },
+    "google-workspace": {
+      "slug": "google-workspace",
+      "pricing_url": "https://workspace.google.com/pricing",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "e3b0c44298fc1c14",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": ""
+    },
+    "microsoft-365": {
+      "slug": "microsoft-365",
+      "pricing_url": "https://www.microsoft.com/en-us/microsoft-365/business/compare-all-microsoft-365-business-products",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "209a4a136165b1b9",
+      "detected_usd_prices": [
+        32.0,
+        23.5,
+        7.0,
+        28.8,
+        20.3,
+        5.4,
+        10.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Microsoft 365 Pricing for Business: Plans & Features This is the Trace Id: 53af0a630ec7da422ef29bfc861fdcd2 Skip to main content Microsoft 365 for business Explore Microsoft 365 apps Pricing for individuals Microsoft 365 Personal Microsoft 365 Family Microsoft 365 Premium Microsoft 365 Pro Student discount pricing Pricing for business Microsoft 365 Business Standard with Copilot Microsoft 365 Business Premium with Copilot For small business For schools For government Pricing for enterprise Microsoft 365 E3 Microsoft 365 E5 Microsoft 365 E7 For enterprise For frontline workers For nonprofits For government Pricing for Copilot Explore Copilot Explore Copilot for individuals Copilot pricing for individuals Explore Copilot for business Copilot pricing for business Explore Copilot for enterprise Copilot pricing for enterprise Microsoft Teams Word Excel PowerPoint Outlook OneDrive SharePoint Planner See all apps and services Microsoft Office Windows 365 Microsoft Viva Microsoft Edge Microsoft Agent 365 Plans and pricing Customer stories Trust Center Blog and community Frontier program Product Roadmap Getting started Templates Deployment assistance Small Business Resource Center Business "
+    },
+    "obsidian-commercial": {
+      "slug": "obsidian-commercial",
+      "pricing_url": "https://obsidian.md/pricing",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "15fc6c9d3a844f59",
+      "detected_usd_prices": [
+        4.0,
+        5.0,
+        8.0,
+        10.0,
+        25.0,
+        50.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing - Obsidian Download Pricing Sync Publish Enterprise English العربية বাংলা Deutsch Español Français Italiano 日本語 한국어 Polski Português (Brasil) Română Русский Svenska 简体中文 Community Account English العربية বাংলা Deutsch Español Français Italiano 日本語 한국어 Polski Português (Brasil) Română Русский Svenska 简体中文 Download Account Sync Publish Pricing Plugins Enterprise Web Clipper Learn more Help About Blog Discord Changelog Community Roadmap Security Merch store Privacy Free without limits. No sign-up required. No strings attached. Optional add-on services make it easy to sync and publish your notes. Yearly Monthly Sync $4 USD Per user, per month, billed annually $5 USD Per user, per month, billed monthly Sign up Learn more Sync notes across devices End-to-end encryption Version history Collaborate on shared vaults Priority support Publish $8 USD Per site, per month, billed annually $10 USD Per site, per month, billed monthly Sign up Learn more Publish notes to the web No technical knowledge required Customizable theme Graph and full text search Priority support 100% user-supported. Optional licenses help support the independent development of Obsidian. Catalyst $25 USD One-time pa"
+    },
+    "intercom": {
+      "slug": "intercom",
+      "pricing_url": "https://www.intercom.com/pricing",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "e3b0c44298fc1c14",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": ""
+    },
+    "zendesk": {
+      "slug": "zendesk",
+      "pricing_url": "https://www.zendesk.com/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "997c360723449cdc",
+      "detected_usd_prices": [
+        19.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Zendesk Pricing Plans | Starting from $19/mo"
+    },
+    "freshdesk": {
+      "slug": "freshdesk",
+      "pricing_url": "https://www.freshworks.com/freshdesk/pricing/",
+      "checked_at": "2026-12-01T08:45:08Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "2cae6e09698da8f1",
+      "detected_usd_prices": [
+        19.0,
+        49.0,
+        2.0,
+        80.0,
+        15.0,
+        55.0,
+        29.0,
+        49.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Freshdesk Customer Support Software Pricing & Plans | Freshdesk Skip to main content The Customer Service Benchmark Report 2026 is now live. Download the report here Skip to main content Products AI Platform Resources Pricing Start for free Get a demo Products AI Platform Resources Demo Pricing Try it free IT service Customer service CRM Plans for Freshdesk Save 20% Annually Monthly $19 /agent/mo, billed annually Launch AI-powered service over email Growth Best suits teams that want: Freddy AI Agent (first 500 sessions included) Ticketing & shared inbox Customer portal & knowledge base Out-of-the-box analytics & reporting Threads & tasks Roles & permissions Available add-ons Additional AI Agent sessions $49 /100 sessions Day passes at $2 /pass Connector app tasks at $80 /5000 tasks MCP actions $15 /1000 actions Try it free $55 /agent/mo, billed annually Scale AI-powered service across your business Pro Most popular Access to more AI and helpdesk features: Freddy AI Agent (first 500 sessions included) Multilingual helpdesk Custom dashboards & reporting Intelligent routing Multiple SLA policies External collaborators Available add-ons Freddy AI Copilot $29 /agent/mo Additional AI Age"
     }
   }
 }
