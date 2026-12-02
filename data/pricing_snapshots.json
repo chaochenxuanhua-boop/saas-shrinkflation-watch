@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-01T08:45:13Z",
+  "updated_at": "2026-12-02T08:46:38Z",
   "tracked_count": 100,
-  "live_probed_count": 63,
+  "live_probed_count": 75,
   "snapshots": {
     "salesforce-sales-cloud": {
       "slug": "salesforce-sales-cloud",
@@ -939,6 +939,173 @@
       ],
       "detected_min_seats": 1,
       "normalized_excerpt": "Freshdesk Customer Support Software Pricing & Plans | Freshdesk Skip to main content The Customer Service Benchmark Report 2026 is now live. Download the report here Skip to main content Products AI Platform Resources Pricing Start for free Get a demo Products AI Platform Resources Demo Pricing Try it free IT service Customer service CRM Plans for Freshdesk Save 20% Annually Monthly $19 /agent/mo, billed annually Launch AI-powered service over email Growth Best suits teams that want: Freddy AI Agent (first 500 sessions included) Ticketing & shared inbox Customer portal & knowledge base Out-of-the-box analytics & reporting Threads & tasks Roles & permissions Available add-ons Additional AI Agent sessions $49 /100 sessions Day passes at $2 /pass Connector app tasks at $80 /5000 tasks MCP actions $15 /1000 actions Try it free $55 /agent/mo, billed annually Scale AI-powered service across your business Pro Most popular Access to more AI and helpdesk features: Freddy AI Agent (first 500 sessions included) Multilingual helpdesk Custom dashboards & reporting Intelligent routing Multiple SLA policies External collaborators Available add-ons Freddy AI Copilot $29 /agent/mo Additional AI Age"
+    },
+    "helpscout": {
+      "slug": "helpscout",
+      "pricing_url": "https://www.helpscout.com/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "201f0d43cdb5d704",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Help Scout Pricing: Affordable Customer Support Software"
+    },
+    "front-app": {
+      "slug": "front-app",
+      "pricing_url": "https://front.com/pricing",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "df011820e28f8f17",
+      "detected_usd_prices": [
+        25.0,
+        65.0,
+        105.0,
+        0.39,
+        20.0,
+        200.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Front Pricing and Plans | Front Introducing: a new way for customer teams and AI agents to work together. Read it now → Product Solutions Resources Pricing Sign in Request a demo Try for free See Front in Action Platform Overview Recent Product Updates Use Cases Customer Service All-in-one support platform Email Management Collaborative shared inboxes Client Communication Personalized service at scale AI Platform Autopilot Beyond happy-path automation Copilot AI help that actually gets complexity Compass Make sure your AI agents measure up External Agents Let any AI agent join the team More Features Omnichannel All the channels, zero chaos Ticketing Complexity in, clarity out Resolve 24/7 self-serve support Knowledge Base Stop answering déjà vu Integrations & API Escape from tab hell Industries Tech Financial Services Logistics Manufacturing Professional Services Travel Teams Customer Support Operations Inbound Sales Account Management Customer Success Using Front Academy Community Help Center Developer Portal Explore Blog Integrations Guides & Webinars Security Customer Stories Download App Front's Support Report Channel Partnerships Four sessions on running agents in customer ops"
+    },
+    "crisp-chat": {
+      "slug": "crisp-chat",
+      "pricing_url": "https://crisp.chat/en/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "12754c529e1bd635",
+      "detected_usd_prices": [
+        45.0,
+        5.0,
+        95.0,
+        25.0,
+        295.0,
+        75.0,
+        45.0,
+        95.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing and plans - Crisp best deals - Crisp NEW Discover the State of AI Support - the 2026 report on AI-powered customer support Crisp The one complete suite for AI-first customer support, including Hugo. Hugo Your best AI support agent teammate. Features AI Agent Apps Pricing Integrations Help Search our website Search ⌘K Go to Dashboard ➡️ Log In Start Free Trial Go to Dashboard Features AI Agent Apps Pricing Integrations Help Widget AI Chatbot CRM Shared Inbox AI Campaigns Analytics Knowledge Ticketing system Status Page Chat SDK Help Center Crisp Unleash Developer Hub Try any plan for free for 14 days Every new account unlocks full access to all Crisp features, letting you explore and see if we’re the right fit for your needs. Trusted by 10,000 companies worldwide Free For solopreneurs and entrepreneurs. Your first shared inbox. Free Forever Use Crisp for free Key features included: Website chat widget Engage with visitors directly on your website. 2 seats included No AI credits included Destroy silos, centralize conversations, improve internal collaboration and enhance customer satisfaction. Shared inbox Get everything related to your customer service right in your pocket. M"
+    },
+    "plain-support": {
+      "slug": "plain-support",
+      "pricing_url": "https://www.plain.com/pricing",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "466c107c7354336e",
+      "detected_usd_prices": [
+        45.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plain Pricing — Plans from $45/user/mo | 7-Day Free Trial"
+    },
+    "gorgias": {
+      "slug": "gorgias",
+      "pricing_url": "https://www.gorgias.com/pricing",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "d8fefdc9f267d59a",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Gorgias Pricing - AI-Powered Ecommerce CX Platform Plans --> Product Solutions Pricing Integrations Resources Login Book a demo Sign up free AI Agent Your AI teammate for customer experience Gaia Helpdesk One inbox for every customer conversation Voice SMS Gorgias product tour -> See what’s new AI Agent Benchmark Designed for Enterprise Trusted by largest Shopify brands to deliver winning experiences Industries Clothing & Apparel Subscriptions Beauty & Cosmetics Health & Wellness Home & Garden Food & Beverage Explore all → Use cases Product Education Proactive engagement Recommendations Explore all → Ecommerce Platforms Shopify BigCommerce Magento WooCommerce Preferred Integrations Loop Returns Yotpo Recharge Bloomreach Attentive Explore all 100+ Apps → Custom Integrations Developer Docs Become an app partner Learn Gorgias Academy Blog Ebooks Connect Customer Stories Partner Stories Events Community Help Center Gorgias Community Behind the Inbox Tools ROI Calculator SKU Generator Playbooks Featured Resource Gorgias Ecom Lab Transparent, data-backed insights for the future of CX. No gates. Just open research. Featured Resource Fall Launch AI Agent on channels, tone of voice by chann"
+    },
+    "tidio": {
+      "slug": "tidio",
+      "pricing_url": "https://www.tidio.com/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "9838de38393d6d94",
+      "detected_usd_prices": [
+        33.0,
+        390.0,
+        63.0,
+        750.0,
+        300.0,
+        24.0,
+        8.0,
+        10.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Tidio Pricing—Find the Best Plan for Your Business Needs EN notifications Notifications Welcome to Tidio chevron_right wand_shine Tell us what you need and we'll design an agent around it arrow_right_alt Try Lyro for free chevron_right Log in Tidio Reply faster to tickets across all channels check Ayro arrow_outward Hire AI to handle customer service Tidio Agents arrow_outward Get a custom AI solution built by experts Hubi AI arrow_outward Run on-brand marketing with an AI coworker Discover out other products Tidio Reply faster to tickets across all channels check Ayro arrow_outward Hire AI to handle customer service Tidio Agents arrow_outward Get a custom AI solution built by experts Hubi AI arrow_outward Run on-brand marketing with an AI coworker Lyro AI Agent Lyro AI Agent chevron_right keyboard_return See customer story diamond Discover Premium Plan Grow faster with done-for-you automation, tailored optimization strategies, and custom limits. mail Contact Sales Product chat_bubble Live Chat chevron_right Lyro AI Agent chevron_right notification_multiple Help Desk chevron_right family_history Flows chevron_right apps Integrations chevron_right arrow_outward See all Tidio feature"
+    },
+    "pylon-support": {
+      "slug": "pylon-support",
+      "pricing_url": "https://usepylon.com/pricing",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "dd74984d03b40057",
+      "detected_usd_prices": [
+        89.0,
+        139.0,
+        10.0,
+        35.0,
+        125.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Pricing for B2B Support Teams | Pylon The support metrics that matter in the age of AI Register now Product Back use cases B2B Support Customer Success AI & Agents Assist Agent Automations Slack Agent Support Agent Skills PLATFORM Analytics & Reporting Account Intelligence Knowledge Base Workforce Management Surveys (NPS & CSAT) Ticketing channel & integrations Slack Microsoft Teams Discord Telegram WhatsApp Phone & SMS Chat Widget Email Applied AI Back Architecture Nexus Trust Trust & Security Product Back use cases B2B Support Customer Success AI & Agents Assist Agent Automations Slack Agent Support Agent Skills PLATFORM Analytics & Reporting Account Intelligence Knowledge Base Workforce Management Surveys (NPS & CSAT) Ticketing channel & integrations Slack Microsoft Teams Discord Telegram WhatsApp Phone & SMS Chat Widget Email Applied AI Back Architecture Nexus Trust Trust & Security Enterprise Integrations Customers Resources Back Learn Events & Webinars Resource Center Interactive Demos Connect About Us Careers platform Help Center Documentation Changelog Resources Back Learn Events & Webinars Resource Center Interactive Demos Connect About Us Careers platform Help Center Docu"
+    },
+    "typeform": {
+      "slug": "typeform",
+      "pricing_url": "https://www.typeform.com/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "a7f89b5640369b52",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Plans & Pricing | Typeform Skip to main content Connect Claude, ChatGPT, or any MCP-ready assistant to your Typeform account. Try it now Platform Platform Platform overview What is Typeform? Typeform AI Your AI know-pilot Typeform MCP New Use Typeform from your AI tools Growth Flow New Automated workflows for GTM teams Research Flow New AI-moderated research studies Contacts & Automations Automated workflows to grow your business Video engagement Interactive video forms Analytics and reporting Answers you can act on Integrations Connect all your apps Tools Form builder Survey maker Quiz maker Test maker Poll builder Application form builder Landing page builder NPS form builder Registration form builder Short form builder TEMPLATES Free form, survey, and quiz templates Choose one → Research Flow Run in-depth AI-moderated studies in hours Learn more → Solutions TEAMS Marketing For B2B and B2C marketing Product For product, UX, and research Human resources For HR, ops, and talent Customer success For CS and education USE CASES Lead generation Employee onboarding Employee satisfaction Employee engagement Customer feedback View all use cases → Plans Core Plans for everyone Growth New P"
+    },
+    "tally-forms": {
+      "slug": "tally-forms",
+      "pricing_url": "https://tally.so/pricing",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "b06c9f4cec8b2d0e",
+      "detected_usd_prices": [
+        24.0,
+        74.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Tally Pricing | Free Form Builder with Unlimited Responses Pricing Log in Sign up Create form Build beautiful forms for free Paywalls getting in the way? Not anymore. Tally gives you unlimited forms and submissions, completely free, as long as you stay within our fair usage guidelines . Unlimited forms Unlimited submissions Collect payments Collect signatures Collect file uploads Custom `Thank You` page Self email notifications Redirect on completion Conditional logic & calculations Prevent duplicate submissions Password protect forms Close forms on limit or date Answer piping 45+ languages & RTL support Google Sheets integration Notion integration Airtable integration Zapier integration Make integration Webhooks And many, many more Powering 2,500,000+ teams at the world’s best companies Do more with Tally Upgrade to access advanced features designed for growing teams and creators. Pay monthly Pay yearly 2 months off Pro $ 24 per month Get started Remove Tally branding. Hide all branding and make your forms truly your own. Custom domains. Host forms on your custom (sub)domain to create branded links. Collaboration. Invite unlimited team members to shared workspaces. Partial submiss"
+    },
+    "jotform": {
+      "slug": "jotform",
+      "pricing_url": "https://www.jotform.com/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "f4db94dd9c4f2ed4",
+      "detected_usd_prices": [],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Jotform Features and Pricing | Jotform"
+    },
+    "surveymonkey": {
+      "slug": "surveymonkey",
+      "pricing_url": "https://www.surveymonkey.com/pricing/teams-and-enterprise",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_404_GUARDED",
+      "normalized_sha256": "853d44edc748cb96",
+      "detected_usd_prices": [
+        25.0
+      ],
+      "detected_min_seats": 3,
+      "normalized_excerpt": ""
+    },
+    "paperform": {
+      "slug": "paperform",
+      "pricing_url": "https://paperform.co/pricing/",
+      "checked_at": "2026-12-02T08:46:33Z",
+      "status": "HTTP_200",
+      "normalized_sha256": "5a0a7227b86136bf",
+      "detected_usd_prices": [
+        10.0,
+        25.0,
+        49.0,
+        20.0,
+        20.0,
+        20.0,
+        10.0,
+        10.0
+      ],
+      "detected_min_seats": 1,
+      "normalized_excerpt": "Features and Pricing | Paperform Products Solutions Integrations Templates Resources Pricing Sign in Start free Products Paperform Paperform is an online form builder like no other. It combines serious digital smarts with beautiful design to create endless possibilities. Papersign Simplify document signing with Papersign, so you can spend less time in email chains and more time on the important stuff. Stepper AI native workflow automation software for small business and solopreneurs Solutions Scheduling Forms Order Forms Payment Forms Calculator Forms Subscription Forms Conditional Logic Quiz Maker Poll Maker Survey Maker See all solutions All Solutions Explore all the solutions you can create with Paperform: surveys, quizzes, tests, payment forms, scheduling forms, and a whole lot more. See all solutions Integrations Google Sheets Mailchimp Active Campaign Slack Trello Hubspot Notion Airtable Asana Intercom Dropbox ConvertKit See all integrations Connect with 9,800+ apps, including direct integrations, Stepper workflows, Zapier and Make. See all integrations Templates Resources Blog Real-life stories, trends, and strategies to help you grow your business. Case Studies Real success"
     }
   }
 }
